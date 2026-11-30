@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-11-30T01:55:59.778Z",
+  "generatedAt": "2026-11-30T11:35:26.314Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2627,
+  "pendingSeo": 2629,
   "channelCounts": {
-    "pending": 468,
-    "wiki": 2,
-    "online": 2157
+    "pending": 467,
+    "wiki": 3,
+    "online": 2159
   },
   "fastClassCounts": {
-    "pending:pending": 468,
-    "wiki:pending": 2,
-    "online:pending": 2157
+    "pending:pending": 467,
+    "wiki:pending": 3,
+    "online:pending": 2159
   },
   "strategicCounts": {
-    "pending:0": 466,
+    "pending:0": 465,
     "wiki:0": 1,
-    "online:2": 71,
-    "online:1": 2086,
-    "wiki:1": 1,
+    "online:2": 72,
+    "online:1": 2087,
+    "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2148
+      "count": 2151
     },
     {
       "id": "itch-new-feed",
-      "count": 2144
+      "count": 2147
     },
     {
       "id": "itch-newest-web",
-      "count": 2141
+      "count": 2144
     },
     {
       "id": "trends-rising-7d",
-      "count": 415
+      "count": 414
     },
     {
       "id": "trends-rising-30d",
-      "count": 292
+      "count": 291
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -47,11 +47,11 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 161
+      "count": 160
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 131
+      "count": 129
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -59,19 +59,19 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 97
+      "count": 98
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 74
+    },
+    {
+      "id": "itch-popular",
+      "count": 74
     },
     {
       "id": "trends-rising-30d-itch-io",
       "count": 73
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 72
-    },
-    {
-      "id": "itch-popular",
-      "count": 72
     },
     {
       "id": "steam-latest-indie",
@@ -90,11 +90,7 @@
       "count": 11
     },
     {
-      "id": "crazygames-new",
-      "count": 2
-    },
-    {
-      "id": "y8-new",
+      "id": "steam-popular-new",
       "count": 2
     },
     {
@@ -102,33 +98,40 @@
       "count": 1
     },
     {
-      "id": "steam-popular-new",
+      "id": "lagged-new",
       "count": 1
     },
     {
-      "id": "lagged-new",
+      "id": "crazygames-new",
       "count": 1
     },
     {
       "id": "poki-new",
       "count": 1
+    },
+    {
+      "id": "y8-new",
+      "count": 1
     }
   ],
   "samples": [
     {
-      "name": "Voxplode: Destruction Sim",
+      "name": "Feed The Dragon",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
+      "discoveryScore": 17,
+      "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 6,
       "strategicCount": 2,
-      "sourceCount": 2,
+      "sourceCount": 5,
       "sourceIds": [
-        "crazygames-new",
-        "y8-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -323,6 +326,25 @@
     },
     {
       "name": "Pickfall",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "AI로 시험 통과하기",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1028,25 +1050,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Mawster",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
