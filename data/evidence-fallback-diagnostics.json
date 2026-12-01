@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-11-30T11:35:26.314Z",
+  "generatedAt": "2026-12-01T02:02:54.479Z",
   "totalCandidates": 3000,
   "pendingSeo": 2629,
   "channelCounts": {
-    "pending": 467,
-    "wiki": 3,
+    "pending": 465,
+    "wiki": 5,
     "online": 2159
   },
   "fastClassCounts": {
-    "pending:pending": 467,
-    "wiki:pending": 3,
+    "pending:pending": 465,
+    "wiki:pending": 5,
     "online:pending": 2159
   },
   "strategicCounts": {
-    "pending:0": 465,
+    "pending:0": 463,
     "wiki:0": 1,
     "online:2": 72,
     "online:1": 2087,
-    "wiki:1": 2,
+    "wiki:1": 4,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2151
+      "count": 2150
     },
     {
       "id": "itch-new-feed",
-      "count": 2147
+      "count": 2146
     },
     {
       "id": "itch-newest-web",
-      "count": 2144
+      "count": 2143
     },
     {
       "id": "trends-rising-7d",
-      "count": 414
+      "count": 412
     },
     {
       "id": "trends-rising-30d",
-      "count": 291
+      "count": 289
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -47,11 +47,11 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 160
+      "count": 158
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 129
+      "count": 127
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -62,15 +62,15 @@
       "count": 98
     },
     {
+      "id": "trends-rising-30d-itch-io",
+      "count": 73
+    },
+    {
       "id": "itch-new-popular-web",
-      "count": 74
+      "count": 73
     },
     {
       "id": "itch-popular",
-      "count": 74
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
       "count": 73
     },
     {
@@ -91,14 +91,18 @@
     },
     {
       "id": "steam-popular-new",
+      "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 2
+    },
+    {
+      "id": "y8-new",
       "count": 2
     },
     {
       "id": "steam-top-wishlist",
-      "count": 1
-    },
-    {
-      "id": "lagged-new",
       "count": 1
     },
     {
@@ -108,13 +112,25 @@
     {
       "id": "poki-new",
       "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
     }
   ],
   "samples": [
+    {
+      "name": "Habibi Doll Care",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "y8-new",
+        "lagged-new"
+      ]
+    },
     {
       "name": "Feed The Dragon",
       "channel": "online",
@@ -158,7 +174,7 @@
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
@@ -177,7 +193,7 @@
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
@@ -1031,25 +1047,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Disk Defragmenter — Free Demo",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
