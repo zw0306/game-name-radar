@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-01T19:15:59.014Z",
+  "generatedAt": "2026-12-02T16:06:43.619Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2628,
+  "pendingSeo": 2626,
   "channelCounts": {
-    "pending": 468,
-    "wiki": 8,
-    "online": 2152
+    "pending": 457,
+    "online": 2154,
+    "wiki": 15
   },
   "fastClassCounts": {
-    "pending:pending": 468,
-    "wiki:pending": 8,
-    "online:pending": 2152
+    "pending:pending": 457,
+    "online:pending": 2154,
+    "wiki:pending": 15
   },
   "strategicCounts": {
-    "pending:0": 466,
+    "pending:0": 455,
+    "online:1": 2085,
     "wiki:0": 1,
-    "online:2": 71,
-    "online:1": 2081,
-    "wiki:1": 7,
+    "online:2": 69,
+    "wiki:1": 14,
     "pending:1": 2
   },
   "topSources": [
@@ -27,19 +27,19 @@
     },
     {
       "id": "itch-new-feed",
-      "count": 2141
+      "count": 2142
     },
     {
       "id": "itch-newest-web",
-      "count": 2137
+      "count": 2138
     },
     {
       "id": "trends-rising-7d",
-      "count": 417
+      "count": 409
     },
     {
       "id": "trends-rising-30d",
-      "count": 288
+      "count": 283
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -47,23 +47,19 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 158
+      "count": 153
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 126
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 100
+      "count": 123
     },
     {
       "id": "trends-rising-30d-indie-game",
       "count": 98
     },
     {
-      "id": "trends-rising-30d-itch-io",
-      "count": 73
+      "id": "trends-rising-7d-itch-io",
+      "count": 97
     },
     {
       "id": "itch-new-popular-web",
@@ -72,6 +68,14 @@
     {
       "id": "itch-popular",
       "count": 72
+    },
+    {
+      "id": "trends-rising-30d-itch-io",
+      "count": 71
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 14
     },
     {
       "id": "steam-latest-indie",
@@ -90,14 +94,6 @@
       "count": 11
     },
     {
-      "id": "steam-popular-new",
-      "count": 7
-    },
-    {
-      "id": "y8-new",
-      "count": 2
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 1
     },
@@ -112,27 +108,13 @@
     {
       "id": "poki-new",
       "count": 1
+    },
+    {
+      "id": "y8-new",
+      "count": 1
     }
   ],
   "samples": [
-    {
-      "name": "World of Quests: Where Is Zorka?",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 14,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 3,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
-      ]
-    },
     {
       "name": "Feed The Dragon",
       "channel": "online",
@@ -702,6 +684,25 @@
     },
     {
       "name": "House Edge",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "World Driving",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
