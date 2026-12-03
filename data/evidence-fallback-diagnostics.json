@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-02T16:06:43.619Z",
+  "generatedAt": "2026-12-03T18:09:46.424Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2626,
+  "pendingSeo": 2623,
   "channelCounts": {
-    "pending": 457,
-    "online": 2154,
-    "wiki": 15
+    "pending": 453,
+    "wiki": 25,
+    "online": 2145
   },
   "fastClassCounts": {
-    "pending:pending": 457,
-    "online:pending": 2154,
-    "wiki:pending": 15
+    "pending:pending": 453,
+    "wiki:pending": 25,
+    "online:pending": 2145
   },
   "strategicCounts": {
-    "pending:0": 455,
-    "online:1": 2085,
+    "pending:0": 451,
     "wiki:0": 1,
-    "online:2": 69,
-    "wiki:1": 14,
+    "online:2": 70,
+    "online:1": 2075,
+    "wiki:1": 24,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2144
+      "count": 2136
     },
     {
       "id": "itch-new-feed",
-      "count": 2142
+      "count": 2134
     },
     {
       "id": "itch-newest-web",
-      "count": 2138
+      "count": 2130
     },
     {
       "id": "trends-rising-7d",
-      "count": 409
+      "count": 405
     },
     {
       "id": "trends-rising-30d",
-      "count": 283
+      "count": 280
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -51,7 +51,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 123
+      "count": 122
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -59,23 +59,23 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 97
+      "count": 93
     },
     {
       "id": "itch-new-popular-web",
-      "count": 72
-    },
-    {
-      "id": "itch-popular",
-      "count": 72
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
       "count": 71
     },
     {
+      "id": "itch-popular",
+      "count": 71
+    },
+    {
+      "id": "trends-rising-30d-itch-io",
+      "count": 69
+    },
+    {
       "id": "steam-popular-new",
-      "count": 14
+      "count": 24
     },
     {
       "id": "steam-latest-indie",
@@ -94,6 +94,10 @@
       "count": 11
     },
     {
+      "id": "y8-new",
+      "count": 2
+    },
+    {
       "id": "steam-top-wishlist",
       "count": 1
     },
@@ -108,19 +112,33 @@
     {
       "id": "poki-new",
       "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
     }
   ],
   "samples": [
+    {
+      "name": "Jelly Weld",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
+      ]
+    },
     {
       "name": "Feed The Dragon",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
@@ -1039,25 +1057,6 @@
         "itch-new-popular-web",
         "itch-popular",
         "itch-new-feed"
-      ]
-    },
-    {
-      "name": "CNC Clicker",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     }
   ]
