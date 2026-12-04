@@ -1,37 +1,36 @@
 {
-  "scannedAt": "2026-12-04T09:41:50.304Z",
+  "scannedAt": "2026-12-04T19:03:30.883Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 277,
+  "totalAdded": 225,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
-      "total": 36,
-      "added": 21
+      "error": "远程站点返回 429"
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 34
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 1
+      "added": 0
     },
     {
       "ok": true,
@@ -45,49 +44,49 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 50
+      "added": 43
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 48
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 5
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 12
+      "added": 11
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 10
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 57
+      "added": 46
     },
     {
       "ok": false,
@@ -100,7 +99,7 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 0
+      "added": 1
     },
     {
       "ok": false,
@@ -142,23 +141,23 @@
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 86,
+  "fastPassedCount": 88,
   "fastWatchCount": 6,
-  "fastRejectedCount": 289,
+  "fastRejectedCount": 302,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 10,
+  "trendsVerified": 0,
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 381,
-  "trendEligibleCount": 86,
-  "trendPendingCount": 76,
+  "seoPassedCount": 396,
+  "trendEligibleCount": 88,
+  "trendPendingCount": 78,
   "trendValidatedCount": 54,
   "risingCount": 2,
   "globalRisingCount": 0,
@@ -166,9 +165,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 0,
-    "watch": 92,
+    "watch": 94,
     "reject": 0,
-    "pending": 2908,
+    "pending": 2906,
     "error": 0
   },
   "trendProvider": "serpapi",
@@ -188,7 +187,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-04T09:41:49.164Z",
+    "checkedAt": "2026-12-04T19:03:30.133Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -202,11 +201,11 @@
     "candidatesVerified": 0,
     "errors": 0,
     "monthlyCallLimit": 4000,
-    "updatedAt": "2026-12-04T09:42:16.037Z"
+    "updatedAt": "2026-12-04T19:03:56.133Z"
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 396
+    "evidence-fallback": 404
   },
   "serperConfigured": true,
   "serperUsage": {
@@ -216,7 +215,7 @@
     "dayUsed": 0,
     "totalLimit": 2450,
     "dailyLimit": 2450,
-    "updatedAt": "2026-12-04T09:42:13.523Z",
+    "updatedAt": "2026-12-04T19:03:54.284Z",
     "lastError": "Not enough credits"
   },
   "googleCseConfiguredSlots": 0,
@@ -236,15 +235,15 @@
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
     "online": 2225,
-    "wiki": 327,
-    "pending": 448
+    "wiki": 330,
+    "pending": 445
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 0,
-    "weak": 326
+    "weak": 329
   },
   "serperVerification": {
     "rushMode": true,
@@ -257,7 +256,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 88,
+    "queueSize": 78,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -267,45 +266,38 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-04T09:42:13.741Z"
+    "ranAt": "2026-12-04T19:03:54.430Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2619,
-    "eligibleCount": 15,
-    "queueSize": 15,
-    "verified": 15,
+    "pendingCount": 2604,
+    "eligibleCount": 8,
+    "queueSize": 8,
+    "verified": 8,
     "channelVerified": {
-      "online": 2,
-      "wiki": 13,
+      "online": 0,
+      "wiki": 8,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 2,
-      "watch": 5,
-      "weak": 8,
+      "pass": 0,
+      "watch": 7,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Open Floor Plan",
-      "Vesper Survival Mod",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Warhammer 40,000: Dawn of War IV",
-      "Rayman Legends Retold",
-      "PowerWash Simulator 2 - Barbie™ Pack",
-      "Debauchery & Magic",
-      "HUNGER",
-      "Waltz and Jam",
-      "Walk Hero",
-      "Colonials",
-      "Put Out The Sun",
-      "Apple Crumble",
-      "Blind Descent",
-      "Keyframes"
+      "Ready or Not: The Fifth Gate",
+      "Thief: The Dark Project Remastered",
+      "Dumpster Gang",
+      "Aeterna Lucis",
+      "Corner Cutters",
+      "Quadrillion Carrots",
+      "Fantasy Blacksmith Simulator",
+      "Dinghai: The Ocean Pillar"
     ],
-    "ranAt": "2026-12-04T09:42:14.525Z"
+    "ranAt": "2026-12-04T19:03:55.001Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -327,7 +319,7 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-04T09:42:15.667Z"
+    "ranAt": "2026-12-04T19:03:55.855Z"
   },
   "channelOpportunityCounts": {
     "online": {
@@ -373,26 +365,26 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 58,
-      "wiki": 83
+      "online": 48,
+      "wiki": 91
     },
     "pendingByTier": {
-      "strong": 62,
-      "secondary": 11,
-      "strategic": 68
+      "strong": 52,
+      "secondary": 13,
+      "strategic": 74
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T09:42:16.246Z"
+    "ranAt": "2026-12-04T19:03:56.290Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-04T09:42:16.397Z",
+    "checkedAt": "2026-12-04T19:03:56.492Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
     "uniqueAccountCount": 1,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 220,
+    "totalIndependentSearchesLeft": 210,
     "accounts": [
       {
         "accountFingerprint": "ea334463bd86",
@@ -401,8 +393,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 30,
-        "totalSearchesLeft": 220,
+        "thisMonthUsage": 40,
+        "totalSearchesLeft": 210,
         "renewalDate": "2026-12-19"
       }
     ],
@@ -419,11 +411,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-19",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 30,
-        "planSearchesLeft": 220,
-        "totalSearchesLeft": 220,
+        "thisMonthUsage": 40,
+        "planSearchesLeft": 210,
+        "totalSearchesLeft": 210,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-04T09:42:16.397Z",
+        "checkedAt": "2026-12-04T19:03:56.491Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -460,42 +452,31 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 1,
-    "remainingAtStart": 10,
-    "queueSize": 141,
-    "verified": 10,
+    "remainingAtStart": 0,
+    "queueSize": 0,
+    "verified": 0,
     "errors": 0,
-    "quotaStopped": true,
+    "quotaStopped": false,
     "tierCounts": {
-      "strong": 10,
+      "strong": 0,
       "secondary": 0,
       "strategic": 0
     },
     "channelVerified": {
-      "online": 10,
+      "online": 0,
       "wiki": 0,
       "pending": 0
     },
     "pendingByTier": {
       "strong": 52,
-      "secondary": 11,
-      "strategic": 68
+      "secondary": 13,
+      "strategic": 74
     },
     "pendingByChannel": {
       "online": 48,
-      "wiki": 83
+      "wiki": 91
     },
-    "verifiedNames": [
-      "every last grain",
-      "Open Floor Plan",
-      "Vesper Survival Mod",
-      "Only Up: Parkour In Apocalypse",
-      "Pool Blast: Merge Balls",
-      "Can You Land?",
-      "StickNinja Mission",
-      "Happy Orange Glass",
-      "Mother Simulator Husband Wife Games",
-      "Season Shift"
-    ],
+    "verifiedNames": [],
     "caps": {
       "online": 999,
       "wiki": 999,
@@ -507,17 +488,17 @@
         "envName": "SERPAPI_API_KEY",
         "ok": true,
         "error": null,
-        "verified": 10,
+        "verified": 0,
         "channelVerified": {
-          "online": 10,
+          "online": 0,
           "wiki": 0,
           "pending": 0
         },
         "errors": 0,
-        "quotaStopped": true
+        "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-04T09:43:37.229Z"
+    "ranAt": "2026-12-04T19:03:56.972Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
@@ -539,7 +520,7 @@
         "updatedAt": "2026-12-04T09:43:34.185Z"
       }
     },
-    "updatedAt": "2026-12-04T09:43:37.277Z"
+    "updatedAt": "2026-12-04T19:03:57.055Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -573,15 +554,15 @@
     },
     "pendingByChannel": {
       "online": 48,
-      "wiki": 83
+      "wiki": 91
     },
     "pendingByTier": {
       "strong": 52,
-      "secondary": 11,
-      "strategic": 68
+      "secondary": 13,
+      "strategic": 74
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T09:43:37.837Z"
+    "ranAt": "2026-12-04T19:03:57.509Z"
   }
 }
