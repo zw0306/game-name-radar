@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-03T18:09:46.424Z",
+  "generatedAt": "2026-12-04T09:42:14.013Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2623,
+  "pendingSeo": 2619,
   "channelCounts": {
-    "pending": 453,
+    "pending": 448,
     "wiki": 25,
-    "online": 2145
+    "online": 2146
   },
   "fastClassCounts": {
-    "pending:pending": 453,
+    "pending:pending": 448,
     "wiki:pending": 25,
-    "online:pending": 2145
+    "online:pending": 2146
   },
   "strategicCounts": {
-    "pending:0": 451,
+    "pending:0": 446,
     "wiki:0": 1,
-    "online:2": 70,
-    "online:1": 2075,
+    "online:2": 73,
+    "online:1": 2073,
     "wiki:1": 24,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2136
+      "count": 2133
     },
     {
       "id": "itch-new-feed",
-      "count": 2134
+      "count": 2131
     },
     {
       "id": "itch-newest-web",
-      "count": 2130
+      "count": 2128
     },
     {
       "id": "trends-rising-7d",
-      "count": 405
+      "count": 400
     },
     {
       "id": "trends-rising-30d",
-      "count": 280
+      "count": 275
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -47,11 +47,11 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 153
+      "count": 150
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 122
+      "count": 119
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -59,23 +59,31 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 93
+      "count": 91
     },
     {
       "id": "itch-new-popular-web",
-      "count": 71
+      "count": 73
     },
     {
       "id": "itch-popular",
-      "count": 71
+      "count": 73
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 69
+      "count": 67
     },
     {
       "id": "steam-popular-new",
       "count": 24
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 12
+    },
+    {
+      "id": "itch-featured",
+      "count": 12
     },
     {
       "id": "steam-latest-indie",
@@ -86,27 +94,19 @@
       "count": 12
     },
     {
-      "id": "itch-featured-feed",
-      "count": 11
-    },
-    {
-      "id": "itch-featured",
-      "count": 11
-    },
-    {
       "id": "y8-new",
+      "count": 3
+    },
+    {
+      "id": "crazygames-new",
+      "count": 2
+    },
+    {
+      "id": "lagged-new",
       "count": 2
     },
     {
       "id": "steam-top-wishlist",
-      "count": 1
-    },
-    {
-      "id": "lagged-new",
-      "count": 1
-    },
-    {
-      "id": "crazygames-new",
       "count": 1
     },
     {
@@ -116,21 +116,40 @@
   ],
   "samples": [
     {
-      "name": "Jelly Weld",
+      "name": "The Pixels are Alive!",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 14,
-      "platforms": 2,
+      "discoveryScore": 17,
+      "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 2,
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sourceIds": [
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
-        "y8-new"
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "The Wormchelor: A Dating Show for Worms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     },
     {
@@ -1038,25 +1057,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "One More Rock! - Demo",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-new-feed"
       ]
     }
   ]
