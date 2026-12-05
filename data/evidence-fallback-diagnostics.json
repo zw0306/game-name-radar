@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-05T10:41:56.166Z",
+  "generatedAt": "2026-12-05T19:15:18.089Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2592,
+  "pendingSeo": 2591,
   "channelCounts": {
-    "pending": 462,
-    "wiki": 7,
-    "online": 2123
+    "pending": 461,
+    "wiki": 6,
+    "online": 2124
   },
   "fastClassCounts": {
-    "pending:pending": 462,
-    "wiki:pending": 7,
-    "online:pending": 2123
+    "pending:pending": 461,
+    "wiki:pending": 6,
+    "online:pending": 2124
   },
   "strategicCounts": {
-    "pending:0": 460,
+    "pending:0": 459,
     "wiki:0": 1,
-    "online:2": 69,
-    "online:1": 2054,
-    "wiki:1": 6,
+    "online:2": 68,
+    "online:1": 2056,
+    "wiki:1": 5,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2113
+      "count": 2115
     },
     {
       "id": "itch-new-feed",
-      "count": 2111
+      "count": 2113
     },
     {
       "id": "itch-newest-web",
-      "count": 2108
+      "count": 2110
     },
     {
       "id": "trends-rising-7d",
-      "count": 410
+      "count": 409
     },
     {
       "id": "trends-rising-30d",
-      "count": 279
+      "count": 277
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -51,7 +51,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 118
+      "count": 117
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -63,15 +63,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 71
+      "count": 70
     },
     {
       "id": "itch-popular",
-      "count": 71
+      "count": 70
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 66
+      "count": 65
     },
     {
       "id": "steam-latest-indie",
@@ -83,15 +83,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 11
+      "count": 10
     },
     {
       "id": "itch-featured",
-      "count": 11
+      "count": 10
     },
     {
       "id": "steam-popular-new",
-      "count": 6
+      "count": 5
     },
     {
       "id": "steam-top-wishlist",
@@ -115,25 +115,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "The Pixels are Alive!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
     {
       "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
@@ -169,6 +150,25 @@
         "itch-popular",
         "itch-featured-feed",
         "itch-featured"
+      ]
+    },
+    {
+      "name": "The Pixels are Alive!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
