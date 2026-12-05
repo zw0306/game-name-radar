@@ -1,66 +1,65 @@
 {
-  "generatedAt": "2026-12-05T01:48:00.337Z",
+  "generatedAt": "2026-12-05T10:41:56.166Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2596,
+  "pendingSeo": 2592,
   "channelCounts": {
-    "pending": 456,
-    "wiki": 10,
-    "online": 2130
+    "pending": 462,
+    "wiki": 7,
+    "online": 2123
   },
   "fastClassCounts": {
-    "pending:pending": 456,
-    "wiki:pending": 10,
-    "online:pending": 2130
+    "pending:pending": 462,
+    "wiki:pending": 7,
+    "online:pending": 2123
   },
   "strategicCounts": {
-    "pending:0": 454,
+    "pending:0": 460,
     "wiki:0": 1,
     "online:2": 69,
-    "wiki:2": 2,
-    "online:1": 2061,
-    "wiki:1": 7,
+    "online:1": 2054,
+    "wiki:1": 6,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2120
+      "count": 2113
     },
     {
       "id": "itch-new-feed",
-      "count": 2118
+      "count": 2111
     },
     {
       "id": "itch-newest-web",
-      "count": 2115
+      "count": 2108
     },
     {
       "id": "trends-rising-7d",
-      "count": 408
+      "count": 410
     },
     {
       "id": "trends-rising-30d",
-      "count": 276
+      "count": 279
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 182
+      "count": 184
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 153
+      "count": 155
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 120
+      "count": 118
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 101
+      "count": 106
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 90
+      "count": 89
     },
     {
       "id": "itch-new-popular-web",
@@ -72,15 +71,15 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 65
+      "count": 66
     },
     {
       "id": "steam-latest-indie",
-      "count": 15
+      "count": 13
     },
     {
       "id": "steam-new",
-      "count": 15
+      "count": 13
     },
     {
       "id": "itch-featured-feed",
@@ -92,7 +91,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 9
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -125,6 +124,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 2,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -1031,25 +1049,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Asteroid Incremental",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
