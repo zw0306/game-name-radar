@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-05T19:15:18.089Z",
+  "generatedAt": "2026-12-06T01:41:25.831Z",
   "totalCandidates": 3000,
   "pendingSeo": 2591,
   "channelCounts": {
-    "pending": 461,
-    "wiki": 6,
-    "online": 2124
+    "pending": 459,
+    "wiki": 5,
+    "online": 2127
   },
   "fastClassCounts": {
-    "pending:pending": 461,
-    "wiki:pending": 6,
-    "online:pending": 2124
+    "pending:pending": 459,
+    "wiki:pending": 5,
+    "online:pending": 2127
   },
   "strategicCounts": {
-    "pending:0": 459,
+    "pending:0": 457,
     "wiki:0": 1,
-    "online:2": 68,
-    "online:1": 2056,
-    "wiki:1": 5,
+    "online:1": 2058,
+    "online:2": 69,
+    "wiki:1": 4,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2115
+      "count": 2118
     },
     {
       "id": "itch-new-feed",
-      "count": 2113
+      "count": 2116
     },
     {
       "id": "itch-newest-web",
-      "count": 2110
+      "count": 2113
     },
     {
       "id": "trends-rising-7d",
-      "count": 409
+      "count": 408
     },
     {
       "id": "trends-rising-30d",
-      "count": 277
+      "count": 275
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -59,7 +59,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 89
+      "count": 88
     },
     {
       "id": "itch-new-popular-web",
@@ -71,7 +71,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 65
+      "count": 63
     },
     {
       "id": "steam-latest-indie",
@@ -91,14 +91,14 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 5
-    },
-    {
-      "id": "steam-top-wishlist",
-      "count": 1
+      "count": 4
     },
     {
       "id": "lagged-new",
+      "count": 2
+    },
+    {
+      "id": "steam-top-wishlist",
       "count": 1
     },
     {
@@ -115,6 +115,24 @@
     }
   ],
   "samples": [
+    {
+      "name": "Prison Escape",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "lagged-new"
+      ]
+    },
     {
       "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
@@ -1030,25 +1048,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Alizel",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [

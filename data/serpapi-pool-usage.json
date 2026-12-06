@@ -2,20 +2,20 @@
   "enabled": true,
   "configuredSlots": 1,
   "month": "2026-12",
-  "monthUsed": 50,
-  "day": "2026-12-05",
+  "monthUsed": 60,
+  "day": "2026-12-06",
   "dayUsed": 10,
   "monthlyLimit": 100,
   "dailyLimit": 10,
   "accounts": {
     "1": {
       "envName": "SERPAPI_API_KEY",
-      "monthUsed": 50,
+      "monthUsed": 60,
       "dayUsed": 10,
       "monthlyLimit": 100,
       "dailyLimit": 10,
-      "updatedAt": "2026-12-05T01:48:57.687Z"
+      "updatedAt": "2026-12-06T01:42:04.992Z"
     }
   },
-  "updatedAt": "2026-12-05T19:15:20.300Z"
+  "updatedAt": "2026-12-06T01:42:07.175Z"
 }
