@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-06T01:41:27.514Z",
+  "checkedAt": "2026-12-06T10:22:57.634Z",
   "accountApiConsumesSearchCredits": false,
   "configuredKeys": 1,
   "workingKeys": 1,
   "uniqueAccountCount": 1,
   "duplicateKeyGroups": [],
-  "totalIndependentSearchesLeft": 200,
+  "totalIndependentSearchesLeft": 190,
   "accounts": [
     {
       "accountFingerprint": "ea334463bd86",
@@ -14,8 +14,8 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 50,
-      "totalSearchesLeft": 200,
+      "thisMonthUsage": 60,
+      "totalSearchesLeft": 190,
       "renewalDate": "2026-12-19"
     }
   ],
@@ -32,11 +32,11 @@
       "planMonthlyPrice": 0,
       "renewalDate": "2026-12-19",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 50,
-      "planSearchesLeft": 200,
-      "totalSearchesLeft": 200,
+      "thisMonthUsage": 60,
+      "planSearchesLeft": 190,
+      "totalSearchesLeft": 190,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-06T01:41:27.514Z",
+      "checkedAt": "2026-12-06T10:22:57.633Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },

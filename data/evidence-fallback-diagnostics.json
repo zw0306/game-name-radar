@@ -1,53 +1,54 @@
 {
-  "generatedAt": "2026-12-06T01:41:25.831Z",
+  "generatedAt": "2026-12-06T10:22:55.480Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2591,
+  "pendingSeo": 2589,
   "channelCounts": {
-    "pending": 459,
+    "pending": 465,
     "wiki": 5,
-    "online": 2127
+    "online": 2119
   },
   "fastClassCounts": {
-    "pending:pending": 459,
+    "pending:pending": 465,
     "wiki:pending": 5,
-    "online:pending": 2127
+    "online:pending": 2119
   },
   "strategicCounts": {
-    "pending:0": 457,
+    "pending:0": 463,
     "wiki:0": 1,
-    "online:1": 2058,
     "online:2": 69,
-    "wiki:1": 4,
+    "wiki:2": 1,
+    "online:1": 2050,
+    "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2118
+      "count": 2109
     },
     {
       "id": "itch-new-feed",
-      "count": 2116
+      "count": 2107
     },
     {
       "id": "itch-newest-web",
-      "count": 2113
+      "count": 2104
     },
     {
       "id": "trends-rising-7d",
-      "count": 408
+      "count": 412
     },
     {
       "id": "trends-rising-30d",
-      "count": 275
+      "count": 276
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 184
+      "count": 186
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 155
+      "count": 157
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -55,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 106
+      "count": 107
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -63,11 +64,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 70
+      "count": 71
     },
     {
       "id": "itch-popular",
-      "count": 70
+      "count": 71
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -94,11 +95,19 @@
       "count": 4
     },
     {
-      "id": "lagged-new",
-      "count": 2
+      "id": "steam-top-wishlist",
+      "count": 1
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "newgrounds-latest",
+      "count": 1
+    },
+    {
+      "id": "newgrounds-new",
+      "count": 1
+    },
+    {
+      "id": "lagged-new",
       "count": 1
     },
     {
@@ -116,21 +125,21 @@
   ],
   "samples": [
     {
-      "name": "Prison Escape",
+      "name": "Perfectly Cut Whiplash!",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 16,
+      "discoveryScore": 13,
       "platforms": 2,
       "browserPlayable": true,
       "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 4,
       "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "lagged-new"
+        "itch-new-popular-web",
+        "itch-popular",
+        "newgrounds-latest",
+        "newgrounds-new"
       ]
     },
     {
