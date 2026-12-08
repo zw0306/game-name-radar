@@ -1,57 +1,58 @@
 {
-  "generatedAt": "2026-12-07T11:33:12.301Z",
+  "generatedAt": "2026-12-08T01:59:53.672Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2582,
+  "pendingSeo": 2584,
   "channelCounts": {
-    "pending": 462,
-    "wiki": 2,
-    "online": 2118
+    "pending": 464,
+    "wiki": 10,
+    "online": 2110
   },
   "fastClassCounts": {
-    "pending:pending": 462,
-    "wiki:pending": 2,
-    "online:pending": 2118
+    "pending:pending": 464,
+    "wiki:pending": 10,
+    "online:pending": 2110
   },
   "strategicCounts": {
-    "pending:0": 461,
+    "pending:0": 463,
     "wiki:0": 1,
-    "online:2": 66,
-    "online:1": 2052,
-    "wiki:1": 1,
-    "pending:1": 1
+    "online:2": 68,
+    "online:1": 2042,
+    "wiki:1": 8,
+    "pending:1": 1,
+    "wiki:2": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2109
+      "count": 2098
     },
     {
       "id": "itch-new-feed",
-      "count": 2107
+      "count": 2096
     },
     {
       "id": "itch-newest-web",
-      "count": 2104
+      "count": 2093
     },
     {
       "id": "trends-rising-7d",
-      "count": 413
+      "count": 414
     },
     {
       "id": "trends-rising-30d",
-      "count": 276
+      "count": 278
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 185
+      "count": 186
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 155
+      "count": 156
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 114
+      "count": 116
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -59,15 +60,15 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 90
+      "count": 89
     },
     {
       "id": "itch-new-popular-web",
-      "count": 68
+      "count": 67
     },
     {
       "id": "itch-popular",
-      "count": 68
+      "count": 67
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -75,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 12
+      "count": 13
     },
     {
       "id": "steam-new",
-      "count": 12
+      "count": 13
     },
     {
       "id": "itch-featured-feed",
@@ -90,48 +91,79 @@
       "count": 9
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 1
-    },
-    {
       "id": "steam-popular-new",
-      "count": 1
+      "count": 9
     },
     {
       "id": "lagged-new",
-      "count": 1
+      "count": 4
+    },
+    {
+      "id": "y8-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
+      "count": 2
+    },
+    {
+      "id": "steam-top-wishlist",
       "count": 1
     },
     {
       "id": "poki-new",
       "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
     }
   ],
   "samples": [
     {
-      "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
+      "name": "Cozy Library : Book Sort",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
+      "discoveryScore": 14,
+      "platforms": 2,
       "browserPlayable": true,
-      "nameRisk": 2,
+      "nameRisk": 0,
       "strategicCount": 2,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
+        "y8-new"
+      ]
+    },
+    {
+      "name": "Loot Hole",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "crazygames-new",
+        "lagged-new"
+      ]
+    },
+    {
+      "name": "Noob’s Sand Art",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "y8-new",
+        "lagged-new"
       ]
     },
     {
@@ -1005,44 +1037,6 @@
     },
     {
       "name": "Living Scraps",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Alizel",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Asteroid Incremental",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
