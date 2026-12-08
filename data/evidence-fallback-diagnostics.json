@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-08T01:59:53.672Z",
+  "generatedAt": "2026-12-08T13:13:35.248Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2584,
+  "pendingSeo": 2583,
   "channelCounts": {
-    "pending": 464,
-    "wiki": 10,
-    "online": 2110
+    "pending": 467,
+    "wiki": 13,
+    "online": 2103
   },
   "fastClassCounts": {
-    "pending:pending": 464,
-    "wiki:pending": 10,
-    "online:pending": 2110
+    "pending:pending": 467,
+    "wiki:pending": 13,
+    "online:pending": 2103
   },
   "strategicCounts": {
-    "pending:0": 463,
+    "pending:0": 466,
     "wiki:0": 1,
-    "online:2": 68,
-    "online:1": 2042,
-    "wiki:1": 8,
-    "pending:1": 1,
-    "wiki:2": 1
+    "online:2": 64,
+    "wiki:2": 1,
+    "online:1": 2039,
+    "wiki:1": 11,
+    "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2098
-    },
-    {
-      "id": "itch-new-feed",
-      "count": 2096
-    },
-    {
-      "id": "itch-newest-web",
       "count": 2093
     },
     {
+      "id": "itch-new-feed",
+      "count": 2091
+    },
+    {
+      "id": "itch-newest-web",
+      "count": 2088
+    },
+    {
       "id": "trends-rising-7d",
-      "count": 414
+      "count": 417
     },
     {
       "id": "trends-rising-30d",
-      "count": 278
+      "count": 280
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 186
+      "count": 189
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -63,16 +63,16 @@
       "count": 89
     },
     {
+      "id": "trends-rising-30d-itch-io",
+      "count": 66
+    },
+    {
       "id": "itch-new-popular-web",
-      "count": 67
+      "count": 66
     },
     {
       "id": "itch-popular",
-      "count": 67
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
-      "count": 64
+      "count": 66
     },
     {
       "id": "steam-latest-indie",
@@ -83,6 +83,10 @@
       "count": 13
     },
     {
+      "id": "steam-popular-new",
+      "count": 12
+    },
+    {
       "id": "itch-featured-feed",
       "count": 9
     },
@@ -91,19 +95,7 @@
       "count": 9
     },
     {
-      "id": "steam-popular-new",
-      "count": 9
-    },
-    {
       "id": "lagged-new",
-      "count": 4
-    },
-    {
-      "id": "y8-new",
-      "count": 3
-    },
-    {
-      "id": "crazygames-new",
       "count": 2
     },
     {
@@ -111,61 +103,19 @@
       "count": 1
     },
     {
+      "id": "crazygames-new",
+      "count": 1
+    },
+    {
       "id": "poki-new",
+      "count": 1
+    },
+    {
+      "id": "y8-new",
       "count": 1
     }
   ],
   "samples": [
-    {
-      "name": "Cozy Library : Book Sort",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 14,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
-      ]
-    },
-    {
-      "name": "Loot Hole",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "crazygames-new",
-        "lagged-new"
-      ]
-    },
-    {
-      "name": "Noob’s Sand Art",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
     {
       "name": "The Pixels are Alive!",
       "channel": "online",
@@ -1052,6 +1002,63 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Alizel",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Asteroid Incremental",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "One More Rock! - Demo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-new-feed"
       ]
     }
   ]
