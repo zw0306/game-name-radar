@@ -4,7 +4,7 @@
     "gameName": "Habibi Doll Care",
     "normalizedName": "habibi doll care",
     "firstSeen": "2026-12-01T02:02:30.613Z",
-    "lastSeen": "2026-12-08T13:13:08.956Z",
+    "lastSeen": "2026-12-09T00:10:02.423Z",
     "status": "new",
     "sources": [
       {
@@ -34,9 +34,9 @@
         "seed": "",
         "windowDays": null,
         "firstSeen": "2026-12-01T02:02:30.613Z",
-        "lastSeen": "2026-12-08T13:13:08.956Z",
+        "lastSeen": "2026-12-09T00:10:02.423Z",
         "currentRank": 37,
-        "previousRank": 32,
+        "previousRank": 37,
         "bestRank": 1
       }
     ],
@@ -68,7 +68,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "online",
-      "checkedAt": "2026-12-08T13:13:33.565Z",
+      "checkedAt": "2026-12-09T00:10:28.904Z",
       "score": 64,
       "classification": "pass",
       "reasons": [
@@ -105,7 +105,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.173Z",
+      "checkedAt": "2026-12-09T00:11:08.412Z",
       "type": "online",
       "channel": "online",
       "confidence": "high",
@@ -130,7 +130,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.173Z",
+      "checkedAt": "2026-12-09T00:11:08.412Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -144,7 +144,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.173Z",
+      "checkedAt": "2026-12-09T00:11:08.412Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -225,21 +225,21 @@
     "score": 19,
     "level": "watch",
     "trend": {
-      "checkedAt": "2026-12-01T02:04:16.674Z",
+      "checkedAt": "2026-12-09T00:11:06.707Z",
       "provider": "serpapi",
       "apiRequests": 1,
       "searchIds": [
-        "6b0e2b1e9b4f1f9a6bced72a"
+        "6b189c977f83217792d9d515"
       ],
       "serpApiUsage": {
         "enabled": true,
         "month": "2026-12",
-        "monthUsed": 9,
-        "day": "2026-12-01",
-        "dayUsed": 9,
-        "updatedAt": "2026-12-01T02:04:14.181Z",
+        "monthUsed": 90,
+        "day": "2026-12-09",
+        "dayUsed": 10,
         "monthlyLimit": 100,
-        "dailyLimit": 10
+        "dailyLimit": 10,
+        "updatedAt": "2026-12-09T00:11:03.389Z"
       },
       "targetMarket": "US_GLOBAL",
       "primaryMarket": "US",
@@ -266,15 +266,15 @@
       "classification": "weak",
       "reasons": [
         "主词7天热度约为 crazy games 的 0.0%",
-        "主词30天热度约为 crazy games 的 0.1%",
-        "“Habibi Doll Care online / play Habibi Doll Care”组合热度约为 crazy games 的 0.0%",
+        "主词30天热度约为 crazy games 的 0.0%",
+        "“Habibi Doll Care online / play Habibi Doll Care”组合热度约为 crazy games 的 0.1%",
         "存在孤立尖峰，暂不视为持续上涨"
       ],
       "ratio7": 0,
-      "ratio30": 0.001,
+      "ratio30": 0,
       "ratio90": 0,
       "qualifiedRatio7": 0,
-      "qualifiedRatio30": 0,
+      "qualifiedRatio30": 0.001,
       "qualifiedRatio90": 0,
       "rising7": false,
       "rising30": false,
@@ -301,12 +301,12 @@
       },
       "thirtyDay": {
         "points": 30,
-        "average": 0.03,
-        "peak": 1,
-        "nonZero": 1,
-        "coverage": 0.03,
-        "earlierAverage": 0.04,
-        "earlierCoverage": 0.04,
+        "average": 0,
+        "peak": 0,
+        "nonZero": 0,
+        "coverage": 0,
+        "earlierAverage": 0,
+        "earlierCoverage": 0,
         "recentAverage": 0,
         "recentCoverage": 0,
         "momentum": 0,
@@ -314,15 +314,15 @@
       },
       "ninetyDay": {
         "points": 92,
-        "average": 0.01,
-        "peak": 1,
-        "nonZero": 1,
-        "coverage": 0.01,
+        "average": 0,
+        "peak": 0,
+        "nonZero": 0,
+        "coverage": 0,
         "earlierAverage": 0,
         "earlierCoverage": 0,
-        "recentAverage": 0.03,
-        "recentCoverage": 0.03,
-        "momentum": 4,
+        "recentAverage": 0,
+        "recentCoverage": 0,
+        "momentum": 0,
         "slope": 0
       },
       "sevenDayQualified": {
@@ -340,16 +340,16 @@
       },
       "thirtyDayQualified": {
         "points": 30,
-        "average": 0,
-        "peak": 0,
-        "nonZero": 0,
-        "coverage": 0,
-        "earlierAverage": 0,
-        "earlierCoverage": 0,
+        "average": 0.03,
+        "peak": 1,
+        "nonZero": 1,
+        "coverage": 0.03,
+        "earlierAverage": 0.04,
+        "earlierCoverage": 0.04,
         "recentAverage": 0,
         "recentCoverage": 0,
         "momentum": 0,
-        "slope": 0
+        "slope": -0.005
       },
       "ninetyDayQualified": {
         "points": 92,
@@ -357,17 +357,987 @@
         "peak": 1,
         "nonZero": 1,
         "coverage": 0.01,
-        "earlierAverage": 0.02,
-        "earlierCoverage": 0.02,
-        "recentAverage": 0,
-        "recentCoverage": 0,
-        "momentum": 0,
+        "earlierAverage": 0,
+        "earlierCoverage": 0,
+        "recentAverage": 0.03,
+        "recentCoverage": 0.03,
+        "momentum": 4,
         "slope": 0
       },
       "validationTier": "strong",
       "validationChannel": "online",
       "validationReason": "在线平台证据与快速热度均通过"
     }
+  },
+  {
+    "id": "auto-Y3J5bWVsaWdodA",
+    "gameName": "CRYMELIGHT",
+    "normalizedName": "crymelight",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-04T19:03:30.883Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_2",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_2",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 2,
+        "previousRank": null,
+        "bestRank": 2
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_9",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_9",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-02T16:06:20.477Z",
+        "lastSeen": "2026-12-02T16:06:20.477Z",
+        "currentRank": 9,
+        "previousRank": null,
+        "bestRank": 9
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_22",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_22",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-03T18:09:24.290Z",
+        "lastSeen": "2026-12-03T18:09:24.290Z",
+        "currentRank": 22,
+        "previousRank": null,
+        "bestRank": 22
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_27",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_27",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T09:41:50.304Z",
+        "lastSeen": "2026-12-04T09:41:50.304Z",
+        "currentRank": 27,
+        "previousRank": null,
+        "bestRank": 27
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_28",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3891160/CRYMELIGHT/?snr=1_7_7_popularnew_150_28",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T19:03:30.883Z",
+        "lastSeen": "2026-12-04T19:03:30.883Z",
+        "currentRank": 28,
+        "previousRank": null,
+        "bestRank": 28
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 14,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "checkedAt": "2026-12-02T16:06:43.779Z",
+      "status": "provisional",
+      "provider": "evidence-fallback",
+      "queryName": "CRYMELIGHT",
+      "classification": "page",
+      "score": 46,
+      "nameRisk": 5,
+      "entityConflict": false,
+      "provisional": true,
+      "confidence": "medium",
+      "sourceCount": 2,
+      "strategicSourceCount": 1,
+      "onlinePlatformCount": 0,
+      "discoveryScore": 13,
+      "reasons": [
+        "存在Steam发行或热门新游证据",
+        "共有2条独立发现记录",
+        "Serper额度不足，当前为平台证据临时验证，仍需后续SERP复核"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "profile": "wiki",
+      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "score": 17,
+      "classification": "weak",
+      "reasons": [
+        "使用Wiki攻略专用内容生态模型",
+        "已进入平台前2名"
+      ],
+      "sourceCount": 1,
+      "rawSourceCount": 1,
+      "sourceAdded24h": 0,
+      "sourceAdded48h": 0,
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "wikiSourceCount": 1,
+      "onlineHighQualityCount": 0,
+      "wikiHighQualityCount": 1,
+      "sharedHighQualityCount": 0,
+      "highQualityCount": 1,
+      "maxRankGain": 0,
+      "bestRank": 2,
+      "suggestionCount": 0,
+      "onlineSuggestionCount": 0,
+      "wikiSuggestionCount": 0,
+      "newSuggestionCount": 0,
+      "newSerpPageCount": 0,
+      "suggestionBaselineReady": true,
+      "serpBaselineReady": true,
+      "youtubeEnabled": false,
+      "youtubeChannels": 0,
+      "youtubeVideos": 0,
+      "youtubeViews": 0,
+      "suggestionSnapshot": [],
+      "serpSnapshot": []
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "type": "wiki",
+      "channel": "wiki",
+      "confidence": "high",
+      "browserPlayable": false,
+      "iframeLikely": false,
+      "embedStatus": "not-applicable",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 5,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未进入Steam Top Wishlists监控榜",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "已发现Steam或下载型游戏来源，未发现浏览器直接可玩版本"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 80
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": true
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": true
+      },
+      "testScore": 16,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 9,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场"
+      ]
+    },
+    "wikiPrelaunch": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "score": 0,
+      "classification": "weak",
+      "reasons": [
+        "尚未进入Steam Top Wishlists监控榜"
+      ],
+      "wishlistRank": 0,
+      "wishlistBestRank": 0,
+      "wishlistRankGain": 0,
+      "wishlistAgeDays": null,
+      "releaseState": "unknown",
+      "releaseDateText": "",
+      "releaseDays": null,
+      "guideIntentCount": 0,
+      "guideSuggestions": [],
+      "youtubeViews": 0,
+      "youtubeVideos": 0,
+      "youtubeChannels": 0,
+      "hasWishlistEvidence": false,
+      "hasSteamMomentum": false,
+      "hasSearchFormation": false,
+      "hasExternalSpillover": false,
+      "hasDemandAcceleration": false,
+      "hasGuideDepth": false,
+      "allowsIndependent": false
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.902Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-aGVsYSBvZiBtaWNlIG1hZ2lj",
+    "gameName": "Hela: of Mice & Magic",
+    "normalizedName": "hela of mice magic",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_3",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_3",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 3,
+        "previousRank": null,
+        "bestRank": 3
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_10",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_10",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-02T16:06:20.477Z",
+        "lastSeen": "2026-12-02T16:06:20.477Z",
+        "currentRank": 10,
+        "previousRank": null,
+        "bestRank": 10
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_23",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_23",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-03T18:09:24.290Z",
+        "lastSeen": "2026-12-07T01:52:10.015Z",
+        "currentRank": 23,
+        "previousRank": 23,
+        "bestRank": 23
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_28",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_28",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T09:41:50.304Z",
+        "lastSeen": "2026-12-05T10:41:26.197Z",
+        "currentRank": 28,
+        "previousRank": 28,
+        "bestRank": 28
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_29",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_29",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T19:03:30.883Z",
+        "lastSeen": "2026-12-04T19:03:30.883Z",
+        "currentRank": 29,
+        "previousRank": null,
+        "bestRank": 29
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_27",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_27",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-05T01:47:32.239Z",
+        "lastSeen": "2026-12-05T19:14:53.269Z",
+        "currentRank": 27,
+        "previousRank": 27,
+        "bestRank": 27
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_22",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_22",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T01:41:01.278Z",
+        "lastSeen": "2026-12-06T01:41:01.278Z",
+        "currentRank": 22,
+        "previousRank": null,
+        "bestRank": 22
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_24",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_24",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T19:16:04.970Z",
+        "lastSeen": "2026-12-06T19:16:04.970Z",
+        "currentRank": 24,
+        "previousRank": null,
+        "bestRank": 24
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_21",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_21",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-07T11:32:46.209Z",
+        "lastSeen": "2026-12-07T11:32:46.209Z",
+        "currentRank": 21,
+        "previousRank": null,
+        "bestRank": 21
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_40",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_40",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-09T00:10:02.423Z",
+        "lastSeen": "2026-12-09T00:10:02.423Z",
+        "currentRank": 40,
+        "previousRank": null,
+        "bestRank": 40
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 14,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "checkedAt": "2026-12-02T16:06:43.779Z",
+      "status": "provisional",
+      "provider": "evidence-fallback",
+      "queryName": "Hela: of Mice & Magic",
+      "classification": "page",
+      "score": 46,
+      "nameRisk": 5,
+      "entityConflict": false,
+      "provisional": true,
+      "confidence": "medium",
+      "sourceCount": 2,
+      "strategicSourceCount": 1,
+      "onlinePlatformCount": 0,
+      "discoveryScore": 13,
+      "reasons": [
+        "存在Steam发行或热门新游证据",
+        "共有2条独立发现记录",
+        "Serper额度不足，当前为平台证据临时验证，仍需后续SERP复核"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "profile": "wiki",
+      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "score": 17,
+      "classification": "weak",
+      "reasons": [
+        "使用Wiki攻略专用内容生态模型",
+        "已进入平台前3名"
+      ],
+      "sourceCount": 1,
+      "rawSourceCount": 1,
+      "sourceAdded24h": 0,
+      "sourceAdded48h": 0,
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "wikiSourceCount": 1,
+      "onlineHighQualityCount": 0,
+      "wikiHighQualityCount": 1,
+      "sharedHighQualityCount": 0,
+      "highQualityCount": 1,
+      "maxRankGain": 0,
+      "bestRank": 3,
+      "suggestionCount": 0,
+      "onlineSuggestionCount": 0,
+      "wikiSuggestionCount": 0,
+      "newSuggestionCount": 0,
+      "newSerpPageCount": 0,
+      "suggestionBaselineReady": true,
+      "serpBaselineReady": true,
+      "youtubeEnabled": false,
+      "youtubeChannels": 0,
+      "youtubeVideos": 0,
+      "youtubeViews": 0,
+      "suggestionSnapshot": [],
+      "serpSnapshot": []
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "type": "wiki",
+      "channel": "wiki",
+      "confidence": "high",
+      "browserPlayable": false,
+      "iframeLikely": false,
+      "embedStatus": "not-applicable",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 10,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未进入Steam Top Wishlists监控榜",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "已发现Steam或下载型游戏来源，未发现浏览器直接可玩版本"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 80
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": true
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": true
+      },
+      "testScore": 16,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 9,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场"
+      ]
+    },
+    "wikiPrelaunch": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "score": 0,
+      "classification": "weak",
+      "reasons": [
+        "尚未进入Steam Top Wishlists监控榜"
+      ],
+      "wishlistRank": 0,
+      "wishlistBestRank": 0,
+      "wishlistRankGain": 0,
+      "wishlistAgeDays": null,
+      "releaseState": "unknown",
+      "releaseDateText": "",
+      "releaseDays": null,
+      "guideIntentCount": 0,
+      "guideSuggestions": [],
+      "youtubeViews": 0,
+      "youtubeVideos": 0,
+      "youtubeChannels": 0,
+      "hasWishlistEvidence": false,
+      "hasSteamMomentum": false,
+      "hasSearchFormation": false,
+      "hasExternalSpillover": false,
+      "hasDemandAcceleration": false,
+      "hasGuideDepth": false,
+      "allowsIndependent": false
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.902Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-Y2xlYXIgdGhlIHNub3c",
+    "gameName": "Clear the Snow",
+    "normalizedName": "clear the snow",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-06T01:41:01.278Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_4",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_4",
+        "date": "Nov 30, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 4,
+        "previousRank": null,
+        "bestRank": 4
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_12",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_12",
+        "date": "Nov 30, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-02T16:06:20.477Z",
+        "lastSeen": "2026-12-02T16:06:20.477Z",
+        "currentRank": 12,
+        "previousRank": null,
+        "bestRank": 12
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_24",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_24",
+        "date": "Nov 30, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-03T18:09:24.290Z",
+        "lastSeen": "2026-12-03T18:09:24.290Z",
+        "currentRank": 24,
+        "previousRank": null,
+        "bestRank": 24
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_23",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3601810/Clear_the_Snow/?snr=1_7_7_popularnew_150_23",
+        "date": "Nov 30, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T01:41:01.278Z",
+        "lastSeen": "2026-12-06T01:41:01.278Z",
+        "currentRank": 23,
+        "previousRank": null,
+        "bestRank": 23
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 14,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "checkedAt": "2026-12-02T16:06:43.779Z",
+      "status": "provisional",
+      "provider": "evidence-fallback",
+      "queryName": "Clear the Snow",
+      "classification": "page",
+      "score": 46,
+      "nameRisk": 6,
+      "entityConflict": false,
+      "provisional": true,
+      "confidence": "medium",
+      "sourceCount": 2,
+      "strategicSourceCount": 1,
+      "onlinePlatformCount": 0,
+      "discoveryScore": 13,
+      "reasons": [
+        "存在Steam发行或热门新游证据",
+        "共有2条独立发现记录",
+        "Serper额度不足，当前为平台证据临时验证，仍需后续SERP复核"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "profile": "wiki",
+      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "score": 17,
+      "classification": "weak",
+      "reasons": [
+        "使用Wiki攻略专用内容生态模型",
+        "已进入平台前4名"
+      ],
+      "sourceCount": 1,
+      "rawSourceCount": 1,
+      "sourceAdded24h": 0,
+      "sourceAdded48h": 0,
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "wikiSourceCount": 1,
+      "onlineHighQualityCount": 0,
+      "wikiHighQualityCount": 1,
+      "sharedHighQualityCount": 0,
+      "highQualityCount": 1,
+      "maxRankGain": 0,
+      "bestRank": 4,
+      "suggestionCount": 0,
+      "onlineSuggestionCount": 0,
+      "wikiSuggestionCount": 0,
+      "newSuggestionCount": 0,
+      "newSerpPageCount": 0,
+      "suggestionBaselineReady": true,
+      "serpBaselineReady": true,
+      "youtubeEnabled": false,
+      "youtubeChannels": 0,
+      "youtubeVideos": 0,
+      "youtubeViews": 0,
+      "suggestionSnapshot": [],
+      "serpSnapshot": []
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "type": "wiki",
+      "channel": "wiki",
+      "confidence": "high",
+      "browserPlayable": false,
+      "iframeLikely": false,
+      "embedStatus": "not-applicable",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 4,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未进入Steam Top Wishlists监控榜",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "已发现Steam或下载型游戏来源，未发现浏览器直接可玩版本"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 76
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": true
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": true
+      },
+      "testScore": 15,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 9,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场"
+      ]
+    },
+    "wikiPrelaunch": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "score": 0,
+      "classification": "weak",
+      "reasons": [
+        "尚未进入Steam Top Wishlists监控榜"
+      ],
+      "wishlistRank": 0,
+      "wishlistBestRank": 0,
+      "wishlistRankGain": 0,
+      "wishlistAgeDays": null,
+      "releaseState": "unknown",
+      "releaseDateText": "",
+      "releaseDays": null,
+      "guideIntentCount": 0,
+      "guideSuggestions": [],
+      "youtubeViews": 0,
+      "youtubeVideos": 0,
+      "youtubeChannels": 0,
+      "hasWishlistEvidence": false,
+      "hasSteamMomentum": false,
+      "hasSearchFormation": false,
+      "hasExternalSpillover": false,
+      "hasDemandAcceleration": false,
+      "hasGuideDepth": false,
+      "allowsIndependent": false
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.902Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
   },
   {
     "id": "auto-Z3JpbWtlZXA",
@@ -550,7 +1520,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-08T13:13:33.572Z",
+      "checkedAt": "2026-12-09T00:10:28.911Z",
       "score": 17,
       "classification": "weak",
       "reasons": [
@@ -586,7 +1556,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.181Z",
+      "checkedAt": "2026-12-09T00:11:08.420Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -612,7 +1582,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.181Z",
+      "checkedAt": "2026-12-09T00:11:08.420Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -626,7 +1596,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.181Z",
+      "checkedAt": "2026-12-09T00:11:08.420Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -672,7 +1642,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.181Z",
+      "checkedAt": "2026-12-09T00:11:08.420Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -701,6 +1671,621 @@
     "social": {
       "modelVersion": 3,
       "checkedAt": "2026-12-01T02:02:52.980Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-a2lsbGRvemVyIHNpbXVsYXRv",
+    "gameName": "KILLDOZER SIMULATOR",
+    "normalizedName": "killdozer simulator",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_1",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_1",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 1,
+        "previousRank": null,
+        "bestRank": 1
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_5",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_5",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-02T16:06:20.477Z",
+        "lastSeen": "2026-12-02T16:06:20.477Z",
+        "currentRank": 5,
+        "previousRank": null,
+        "bestRank": 5
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_18",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_18",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-03T18:09:24.290Z",
+        "lastSeen": "2026-12-07T11:32:46.209Z",
+        "currentRank": 18,
+        "previousRank": 18,
+        "bestRank": 18
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_24",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_24",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T09:41:50.304Z",
+        "lastSeen": "2026-12-05T01:47:32.239Z",
+        "currentRank": 24,
+        "previousRank": 24,
+        "bestRank": 24
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_25",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_25",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-04T19:03:30.883Z",
+        "lastSeen": "2026-12-05T19:14:53.269Z",
+        "currentRank": 25,
+        "previousRank": 25,
+        "bestRank": 25
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_26",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_26",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-05T10:41:26.197Z",
+        "lastSeen": "2026-12-05T10:41:26.197Z",
+        "currentRank": 26,
+        "previousRank": null,
+        "bestRank": 26
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_20",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_20",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T01:41:01.278Z",
+        "lastSeen": "2026-12-07T01:52:10.015Z",
+        "currentRank": 20,
+        "previousRank": 20,
+        "bestRank": 20
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_21",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_21",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T10:22:30.686Z",
+        "lastSeen": "2026-12-06T10:22:30.686Z",
+        "currentRank": 21,
+        "previousRank": null,
+        "bestRank": 21
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_22",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_22",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-06T19:16:04.970Z",
+        "lastSeen": "2026-12-06T19:16:04.970Z",
+        "currentRank": 22,
+        "previousRank": null,
+        "bestRank": 22
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_28",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_28",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-08T01:59:24.885Z",
+        "lastSeen": "2026-12-08T01:59:24.885Z",
+        "currentRank": 28,
+        "previousRank": null,
+        "bestRank": 28
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_31",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_31",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-08T13:13:08.956Z",
+        "lastSeen": "2026-12-08T13:13:08.956Z",
+        "currentRank": 31,
+        "previousRank": null,
+        "bestRank": 31
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_38",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_38",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-09T00:10:02.423Z",
+        "lastSeen": "2026-12-09T00:10:02.423Z",
+        "currentRank": 38,
+        "previousRank": null,
+        "bestRank": 38
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 14,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "checkedAt": "2026-12-02T16:06:43.779Z",
+      "status": "provisional",
+      "provider": "evidence-fallback",
+      "queryName": "KILLDOZER SIMULATOR",
+      "classification": "page",
+      "score": 44,
+      "nameRisk": 9,
+      "entityConflict": false,
+      "provisional": true,
+      "confidence": "medium",
+      "sourceCount": 2,
+      "strategicSourceCount": 1,
+      "onlinePlatformCount": 0,
+      "discoveryScore": 13,
+      "reasons": [
+        "存在Steam发行或热门新游证据",
+        "共有2条独立发现记录",
+        "Serper额度不足，当前为平台证据临时验证，仍需后续SERP复核"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "profile": "wiki",
+      "checkedAt": "2026-12-09T00:10:28.914Z",
+      "score": 15,
+      "classification": "weak",
+      "reasons": [
+        "使用Wiki攻略专用内容生态模型",
+        "已进入平台前1名"
+      ],
+      "sourceCount": 1,
+      "rawSourceCount": 1,
+      "sourceAdded24h": 0,
+      "sourceAdded48h": 0,
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "wikiSourceCount": 1,
+      "onlineHighQualityCount": 0,
+      "wikiHighQualityCount": 1,
+      "sharedHighQualityCount": 0,
+      "highQualityCount": 1,
+      "maxRankGain": 0,
+      "bestRank": 1,
+      "suggestionCount": 0,
+      "onlineSuggestionCount": 0,
+      "wikiSuggestionCount": 0,
+      "newSuggestionCount": 0,
+      "newSerpPageCount": 0,
+      "suggestionBaselineReady": true,
+      "serpBaselineReady": true,
+      "youtubeEnabled": false,
+      "youtubeChannels": 0,
+      "youtubeVideos": 0,
+      "youtubeViews": 0,
+      "suggestionSnapshot": [],
+      "serpSnapshot": []
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "type": "wiki",
+      "channel": "wiki",
+      "confidence": "high",
+      "browserPlayable": false,
+      "iframeLikely": false,
+      "embedStatus": "not-applicable",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 12,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未进入Steam Top Wishlists监控榜",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "已发现Steam或下载型游戏来源，未发现浏览器直接可玩版本"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 64
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": true
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": true
+      },
+      "testScore": 14,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 8,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "Steam近期增长速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场"
+      ]
+    },
+    "wikiPrelaunch": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "score": 0,
+      "classification": "weak",
+      "reasons": [
+        "尚未进入Steam Top Wishlists监控榜"
+      ],
+      "wishlistRank": 0,
+      "wishlistBestRank": 0,
+      "wishlistRankGain": 0,
+      "wishlistAgeDays": null,
+      "releaseState": "unknown",
+      "releaseDateText": "",
+      "releaseDays": null,
+      "guideIntentCount": 0,
+      "guideSuggestions": [],
+      "youtubeViews": 0,
+      "youtubeVideos": 0,
+      "youtubeChannels": 0,
+      "hasWishlistEvidence": false,
+      "hasSteamMomentum": false,
+      "hasSearchFormation": false,
+      "hasExternalSpillover": false,
+      "hasDemandAcceleration": false,
+      "hasGuideDepth": false,
+      "allowsIndependent": false
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.902Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-ZGRsYw",
+    "gameName": "ddlc",
+    "normalizedName": "ddlc",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "trends-rising-7d-itch-io|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=ddlc",
+        "sourceId": "trends-rising-7d-itch-io",
+        "name": "Trends上涨 7天 · itch io",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=ddlc",
+        "date": "2026-12-05T01:47:36.905Z",
+        "growth": "+150%",
+        "seed": "itch io",
+        "windowDays": 7,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-05T01:47:32.239Z",
+        "currentRank": 7,
+        "previousRank": 6,
+        "bestRank": 6
+      },
+      {
+        "key": "trends-rising-30d-itch-io|https://trends.google.com/trends/explore?date=today 1-m&geo=US&q=ddlc",
+        "sourceId": "trends-rising-30d-itch-io",
+        "name": "Trends上涨 30天 · itch io",
+        "kind": "trends-rising-30d",
+        "url": "https://trends.google.com/trends/explore?date=today 1-m&geo=US&q=ddlc",
+        "date": "2026-12-09T00:10:12.002Z",
+        "growth": "Breakout",
+        "seed": "itch io",
+        "windowDays": 30,
+        "firstSeen": "2026-12-05T01:47:32.239Z",
+        "lastSeen": "2026-12-09T00:10:02.423Z",
+        "currentRank": 12,
+        "previousRank": 10,
+        "bestRank": 1
+      },
+      {
+        "key": "trends-rising-7d-horror-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=ddlc",
+        "sourceId": "trends-rising-7d-horror-game",
+        "name": "Trends上涨 7天 · horror game",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=ddlc",
+        "date": "2026-12-05T19:15:10.254Z",
+        "growth": "+300%",
+        "seed": "horror game",
+        "windowDays": 7,
+        "firstSeen": "2026-12-05T01:47:32.239Z",
+        "lastSeen": "2026-12-05T19:14:53.269Z",
+        "currentRank": 2,
+        "previousRank": 4,
+        "bestRank": 2
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 20,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "type": "pending",
+      "channel": "pending",
+      "confidence": "low",
+      "browserPlayable": null,
+      "iframeLikely": null,
+      "embedStatus": "unknown",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.922Z",
       "score": 0,
       "classification": "pending",
       "confidence": "low",
@@ -799,7 +2384,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.188Z",
+      "checkedAt": "2026-12-09T00:11:08.427Z",
       "type": "pending",
       "channel": "pending",
       "confidence": "low",
@@ -824,7 +2409,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.188Z",
+      "checkedAt": "2026-12-09T00:11:08.427Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -838,7 +2423,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.188Z",
+      "checkedAt": "2026-12-09T00:11:08.427Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -886,6 +2471,2963 @@
     "social": {
       "modelVersion": 3,
       "checkedAt": "2026-12-01T02:02:52.989Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-ZXJlYnVz",
+    "gameName": "erebus",
+    "normalizedName": "erebus",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-05T10:41:26.197Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "trends-rising-7d-indie-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=erebus%20game",
+        "sourceId": "trends-rising-7d-indie-game",
+        "name": "Trends上涨 7天 · indie game",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=erebus%20game",
+        "date": "2026-12-05T01:47:44.049Z",
+        "growth": "Breakout",
+        "seed": "indie game",
+        "windowDays": 7,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-05T01:47:32.239Z",
+        "currentRank": 3,
+        "previousRank": 2,
+        "bestRank": 2
+      },
+      {
+        "key": "trends-rising-7d-horror-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=erebus%20game",
+        "sourceId": "trends-rising-7d-horror-game",
+        "name": "Trends上涨 7天 · horror game",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=erebus%20game",
+        "date": "2026-12-05T10:41:48.125Z",
+        "growth": "Breakout",
+        "seed": "horror game",
+        "windowDays": 7,
+        "firstSeen": "2026-12-05T10:41:26.197Z",
+        "lastSeen": "2026-12-05T10:41:26.197Z",
+        "currentRank": 1,
+        "previousRank": null,
+        "bestRank": 1
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 15,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "type": "pending",
+      "channel": "pending",
+      "confidence": "low",
+      "browserPlayable": null,
+      "iframeLikely": null,
+      "embedStatus": "unknown",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.922Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-d2FuMnRhbGs",
+    "gameName": "wan2talk",
+    "normalizedName": "wan2talk",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "trends-rising-7d-itch-io|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=wan2talk%20itch%20io",
+        "sourceId": "trends-rising-7d-itch-io",
+        "name": "Trends上涨 7天 · itch io",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=wan2talk%20itch%20io",
+        "date": "2026-12-01T19:15:36.562Z",
+        "growth": "+300%",
+        "seed": "itch io",
+        "windowDays": 7,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 4,
+        "previousRank": null,
+        "bestRank": 4
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 11,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "type": "pending",
+      "channel": "pending",
+      "confidence": "low",
+      "browserPlayable": null,
+      "iframeLikely": null,
+      "embedStatus": "unknown",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.922Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-bWFkaXNvbiBob3Jyb3I",
+    "gameName": "madison horror",
+    "normalizedName": "madison horror",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "trends-rising-7d-horror-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
+        "sourceId": "trends-rising-7d-horror-game",
+        "name": "Trends上涨 7天 · horror game",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
+        "date": "2026-12-01T19:15:50.122Z",
+        "growth": "+50%",
+        "seed": "horror game",
+        "windowDays": 7,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 5,
+        "previousRank": null,
+        "bestRank": 5
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 11,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "type": "pending",
+      "channel": "pending",
+      "confidence": "low",
+      "browserPlayable": null,
+      "iframeLikely": null,
+      "embedStatus": "unknown",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.922Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-dGlueSBkaW5vIHRyZWs",
+    "gameName": "Tiny Dino Trek",
+    "normalizedName": "tiny dino trek",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://firefly-story-studio.itch.io/tiny-dino-trek",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://firefly-story-studio.itch.io/tiny-dino-trek",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 14,
+        "previousRank": null,
+        "bestRank": 14
+      },
+      {
+        "key": "itch-new-feed|https://firefly-story-studio.itch.io/tinydinotrek",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://firefly-story-studio.itch.io/tinydinotrek",
+        "date": "Tue, 01 Dec 2026 18:31:31 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 34,
+        "previousRank": null,
+        "bestRank": 34
+      },
+      {
+        "key": "itch-new-feed|https://firefly-story-studio.itch.io/tiny-dino-trek",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://firefly-story-studio.itch.io/tiny-dino-trek",
+        "date": "Tue, 01 Dec 2026 18:23:05 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 35,
+        "previousRank": null,
+        "bestRank": 35
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 11,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-dGhlIGFmdGVyIGxpZmUgb2Yg",
+    "gameName": "The (After)Life of Katthy",
+    "normalizedName": "the after life of katthy",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://mindfulmaniacs.itch.io/the-afterlife-of-katthy",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://mindfulmaniacs.itch.io/the-afterlife-of-katthy",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 1,
+        "previousRank": null,
+        "bestRank": 1
+      },
+      {
+        "key": "itch-new-feed|https://mindfulmaniacs.itch.io/the-afterlife-of-katthy",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://mindfulmaniacs.itch.io/the-afterlife-of-katthy",
+        "date": "Tue, 01 Dec 2026 19:02:11 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 6,
+        "previousRank": null,
+        "bestRank": 6
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.893Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-c2ljayBzaW4gbmV0",
+    "gameName": "Sick sin net",
+    "normalizedName": "sick sin net",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://sick8ball.itch.io/sick-sin-net",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://sick8ball.itch.io/sick-sin-net",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 2,
+        "previousRank": null,
+        "bestRank": 2
+      },
+      {
+        "key": "itch-new-feed|https://sick8ball.itch.io/sick-sin-net",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://sick8ball.itch.io/sick-sin-net",
+        "date": "Tue, 01 Dec 2026 19:03:38 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 8,
+        "previousRank": null,
+        "bestRank": 8
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.893Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-YmVhdCBob3AgZGlzY28",
+    "gameName": "Beat Hop Disco",
+    "normalizedName": "beat hop disco",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://avinash-shah.itch.io/beat-hop-disco",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://avinash-shah.itch.io/beat-hop-disco",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 3,
+        "previousRank": null,
+        "bestRank": 3
+      },
+      {
+        "key": "itch-new-feed|https://avinash-shah.itch.io/beat-hop-disco",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://avinash-shah.itch.io/beat-hop-disco",
+        "date": "Tue, 01 Dec 2026 18:30:12 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 9,
+        "previousRank": null,
+        "bestRank": 9
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.893Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-ZGVrc2luIHNpbXVsYXRvcg",
+    "gameName": "Deksin Simulator",
+    "normalizedName": "deksin simulator",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://phuwadon007.itch.io/deksin-simulator",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://phuwadon007.itch.io/deksin-simulator",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 5,
+        "previousRank": null,
+        "bestRank": 5
+      },
+      {
+        "key": "itch-new-feed|https://phuwadon007.itch.io/deksin-simulator",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://phuwadon007.itch.io/deksin-simulator",
+        "date": "Tue, 01 Dec 2026 18:23:19 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 18,
+        "previousRank": null,
+        "bestRank": 18
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.893Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-ZnJvbnRsaW5lcg",
+    "gameName": "Frontliner",
+    "normalizedName": "frontliner",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://konquestlockedin.itch.io/frontliner",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://konquestlockedin.itch.io/frontliner",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 6,
+        "previousRank": null,
+        "bestRank": 6
+      },
+      {
+        "key": "itch-new-feed|https://konquestlockedin.itch.io/frontliner",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://konquestlockedin.itch.io/frontliner",
+        "date": "Tue, 01 Dec 2026 18:58:28 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 20,
+        "previousRank": null,
+        "bestRank": 20
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-bWluZHNwcmVhZA",
+    "gameName": "MindSpread",
+    "normalizedName": "mindspread",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://guiji.itch.io/mindspread",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://guiji.itch.io/mindspread",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 7,
+        "previousRank": null,
+        "bestRank": 7
+      },
+      {
+        "key": "itch-new-feed|https://guiji.itch.io/mindspread",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://guiji.itch.io/mindspread",
+        "date": "Tue, 01 Dec 2026 16:23:17 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 24,
+        "previousRank": null,
+        "bestRank": 24
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-d293IHRoYXRzIGdvb2Q",
+    "gameName": "WOW!That's Good 哇！好好玩！",
+    "normalizedName": "wow thats good",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://justinho0325.itch.io/wowthats-good20261202",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://justinho0325.itch.io/wowthats-good20261202",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 11,
+        "previousRank": null,
+        "bestRank": 11
+      },
+      {
+        "key": "itch-new-feed|https://justinho0325.itch.io/wowthats-good20261202",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://justinho0325.itch.io/wowthats-good20261202",
+        "date": "Tue, 01 Dec 2026 18:54:20 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 30,
+        "previousRank": null,
+        "bestRank": 30
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-ZW5ncmFtIHJwZw",
+    "gameName": "Engram RPG",
+    "normalizedName": "engram rpg",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://gurchiek.itch.io/engram",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://gurchiek.itch.io/engram",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 12,
+        "previousRank": null,
+        "bestRank": 12
+      },
+      {
+        "key": "itch-new-feed|https://gurchiek.itch.io/engram",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://gurchiek.itch.io/engram",
+        "date": "Tue, 01 Dec 2026 18:39:25 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 32,
+        "previousRank": null,
+        "bestRank": 32
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-c3F1YXJlIHVwIGFkdmVudHVy",
+    "gameName": "Square Up Adventure",
+    "normalizedName": "square up adventure",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://magamesstudioz.itch.io/square-up-adventure",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://magamesstudioz.itch.io/square-up-adventure",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 13,
+        "previousRank": null,
+        "bestRank": 13
+      },
+      {
+        "key": "itch-new-feed|https://magamesstudioz.itch.io/square-up-adventure",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://magamesstudioz.itch.io/square-up-adventure",
+        "date": "Tue, 01 Dec 2026 18:39:49 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 33,
+        "previousRank": null,
+        "bestRank": 33
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-YmVmb3JlIHRoZSBzdW4gZG9l",
+    "gameName": "Before The Sun Does Down",
+    "normalizedName": "before the sun does down",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://seanfrmthedale.itch.io/before-the-sun-does-down",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://seanfrmthedale.itch.io/before-the-sun-does-down",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 9,
+        "previousRank": null,
+        "bestRank": 9
+      },
+      {
+        "key": "itch-new-feed|https://seanfrmthedale.itch.io/before-the-sun-does-down",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://seanfrmthedale.itch.io/before-the-sun-does-down",
+        "date": "Tue, 01 Dec 2026 04:41:38 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 27,
+        "previousRank": null,
+        "bestRank": 27
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-c215YW5h",
+    "gameName": "Смяна (Smyana)",
+    "normalizedName": "smyana",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://drache93.itch.io/smyana",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://drache93.itch.io/smyana",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 8,
+        "previousRank": null,
+        "bestRank": 8
+      },
+      {
+        "key": "itch-new-feed|https://drache93.itch.io/smyana",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://drache93.itch.io/smyana",
+        "date": "Sun, 29 Nov 2026 21:10:08 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 26,
+        "previousRank": null,
+        "bestRank": 26
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.894Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-bGVkZ2VycnVu",
+    "gameName": "LedgerRun",
+    "normalizedName": "ledgerrun",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-01T19:15:31.468Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "itch-newest-web|https://mfvrse.itch.io/ledgerrun",
+        "sourceId": "itch-newest-web",
+        "name": "itch.io 最新网页游戏",
+        "kind": "itch-new",
+        "url": "https://mfvrse.itch.io/ledgerrun",
+        "date": "",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 4,
+        "previousRank": null,
+        "bestRank": 4
+      },
+      {
+        "key": "itch-new-feed|https://mfvrse.itch.io/ledgerrun",
+        "sourceId": "itch-new-feed",
+        "name": "itch.io New Feed",
+        "kind": "itch-new",
+        "url": "https://mfvrse.itch.io/ledgerrun",
+        "date": "Sat, 21 Nov 2026 05:53:17 GMT",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-01T19:15:31.468Z",
+        "currentRank": 16,
+        "previousRank": null,
+        "bestRank": 16
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 8,
+    "discoveryLevel": "verify",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "type": "online",
+      "channel": "online",
+      "confidence": "medium",
+      "browserPlayable": true,
+      "iframeLikely": null,
+      "embedStatus": "needs-check",
+      "onlineSourceCount": 1,
+      "onlinePlatformCount": 1,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "尚未完成社媒热度验证",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "已在1个浏览器游戏平台或HTML5榜单出现"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.893Z",
       "score": 0,
       "classification": "pending",
       "confidence": "low",
@@ -984,7 +5526,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1010,7 +5552,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1024,7 +5566,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1170,7 +5712,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1196,7 +5738,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1210,7 +5752,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1356,7 +5898,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1382,7 +5924,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1396,7 +5938,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1542,7 +6084,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1568,7 +6110,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1582,7 +6124,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1728,7 +6270,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1754,7 +6296,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1768,7 +6310,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1914,7 +6456,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -1940,7 +6482,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1954,7 +6496,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2100,7 +6642,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -2126,7 +6668,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2140,7 +6682,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2286,7 +6828,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -2312,7 +6854,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2326,7 +6868,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2472,7 +7014,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -2498,7 +7040,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2512,7 +7054,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2658,7 +7200,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -2684,7 +7226,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2698,7 +7240,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2844,7 +7386,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -2870,7 +7412,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2884,7 +7426,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3030,7 +7572,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3056,7 +7598,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3070,7 +7612,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3216,7 +7758,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3242,7 +7784,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3256,7 +7798,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3402,7 +7944,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3428,7 +7970,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3442,7 +7984,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3588,7 +8130,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3614,7 +8156,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3628,7 +8170,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3774,7 +8316,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3800,7 +8342,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3814,7 +8356,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3960,7 +8502,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3986,7 +8528,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4000,7 +8542,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4146,7 +8688,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4172,7 +8714,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4186,7 +8728,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4332,7 +8874,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4358,7 +8900,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4372,7 +8914,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-08T13:13:38.203Z",
+      "checkedAt": "2026-12-09T00:11:08.442Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,

@@ -1,46 +1,45 @@
 {
-  "generatedAt": "2026-12-08T13:13:35.248Z",
+  "generatedAt": "2026-12-09T00:10:30.463Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2583,
+  "pendingSeo": 2577,
   "channelCounts": {
-    "pending": 467,
+    "pending": 470,
     "wiki": 13,
-    "online": 2103
+    "online": 2094
   },
   "fastClassCounts": {
-    "pending:pending": 467,
+    "pending:pending": 470,
     "wiki:pending": 13,
-    "online:pending": 2103
+    "online:pending": 2094
   },
   "strategicCounts": {
-    "pending:0": 466,
+    "pending:0": 469,
+    "wiki:1": 12,
     "wiki:0": 1,
-    "online:2": 64,
-    "wiki:2": 1,
-    "online:1": 2039,
-    "wiki:1": 11,
+    "online:2": 65,
+    "online:1": 2029,
     "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2093
+      "count": 2083
     },
     {
       "id": "itch-new-feed",
-      "count": 2091
+      "count": 2081
     },
     {
       "id": "itch-newest-web",
-      "count": 2088
+      "count": 2078
     },
     {
       "id": "trends-rising-7d",
-      "count": 417
+      "count": 421
     },
     {
       "id": "trends-rising-30d",
-      "count": 280
+      "count": 284
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -48,11 +47,11 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 156
+      "count": 159
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 116
+      "count": 118
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -60,11 +59,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 89
+      "count": 90
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 66
+      "count": 68
     },
     {
       "id": "itch-new-popular-web",
@@ -84,7 +83,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -96,6 +95,10 @@
     },
     {
       "id": "lagged-new",
+      "count": 3
+    },
+    {
+      "id": "y8-new",
       "count": 2
     },
     {
@@ -109,13 +112,44 @@
     {
       "id": "poki-new",
       "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
     }
   ],
   "samples": [
+    {
+      "name": "Toys Cleaning ASMR",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "y8-new",
+        "lagged-new"
+      ]
+    },
+    {
+      "name": "AI로 시험 통과하기",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
     {
       "name": "The Pixels are Alive!",
       "channel": "online",
@@ -346,25 +380,6 @@
     },
     {
       "name": "Pickfall",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "AI로 시험 통과하기",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1040,25 +1055,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "One More Rock! - Demo",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-new-feed"
       ]
     }
   ]

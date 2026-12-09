@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2026-12-08T13:13:08.956Z",
+  "scannedAt": "2026-12-09T00:10:02.423Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 281,
+  "totalAdded": 266,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 33
     },
     {
       "ok": false,
@@ -19,23 +19,25 @@
       "error": "远程站点返回 429"
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "error": "远程站点返回 429"
+      "total": 10,
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 31
+      "added": 2
     },
     {
       "ok": true,
@@ -49,34 +51,34 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 5
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 12
+      "added": 11
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 18
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 140,
+      "total": 141,
       "added": 1
     },
     {
@@ -84,7 +86,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 46
+      "added": 47
     },
     {
       "ok": false,
@@ -97,14 +99,14 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 6
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 8,
-      "added": 5
+      "total": 15,
+      "added": 7
     },
     {
       "ok": true,
@@ -117,79 +119,81 @@
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 11,
-      "added": 8
+      "total": 5,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 15,
+      "total": 16,
+      "added": 7
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-horror-game",
+      "sourceName": "Trends上涨 7天 · horror game",
+      "total": 12,
       "added": 8
     },
     {
-      "ok": false,
-      "sourceId": "trends-rising-7d-horror-game",
-      "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
-    },
-    {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 11,
+      "added": 2
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 92,
-  "fastWatchCount": 6,
-  "fastRejectedCount": 319,
+  "fastPassedCount": 91,
+  "fastWatchCount": 14,
+  "fastRejectedCount": 318,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 0,
+  "trendsVerified": 10,
   "trendErrors": 0,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 417,
-  "trendEligibleCount": 92,
-  "trendPendingCount": 83,
-  "trendValidatedCount": 69,
+  "seoPassedCount": 423,
+  "trendEligibleCount": 91,
+  "trendPendingCount": 82,
+  "trendValidatedCount": 70,
   "risingCount": 0,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 0,
-    "watch": 102,
+    "watch": 106,
     "reject": 0,
-    "pending": 2898,
+    "pending": 2894,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 69
+    "serpapi": 70
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
     "enabled": true,
     "month": "2026-12",
-    "monthUsed": 80,
-    "day": "2026-12-08",
+    "monthUsed": 90,
+    "day": "2026-12-09",
     "dayUsed": 10,
     "monthlyLimit": 100,
     "dailyLimit": 10,
-    "updatedAt": "2026-12-08T02:00:24.294Z"
+    "updatedAt": "2026-12-09T00:11:03.389Z"
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-08T13:13:08.258Z",
+    "checkedAt": "2026-12-09T00:10:01.178Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -203,28 +207,28 @@
     "candidatesVerified": 0,
     "errors": 0,
     "monthlyCallLimit": 4000,
-    "updatedAt": "2026-12-08T13:13:36.644Z"
+    "updatedAt": "2026-12-09T00:10:31.865Z"
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 425
+    "evidence-fallback": 428
   },
   "serperConfigured": true,
   "serperUsage": {
     "enabled": true,
     "totalUsed": 2170,
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "dayUsed": 0,
     "totalLimit": 2450,
     "dailyLimit": 2450,
-    "updatedAt": "2026-12-08T13:13:34.943Z",
+    "updatedAt": "2026-12-09T00:10:30.108Z",
     "lastError": "Not enough credits"
   },
   "googleCseConfiguredSlots": 0,
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -236,16 +240,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 2188,
-    "wiki": 345,
-    "pending": 467
+    "online": 2178,
+    "wiki": 352,
+    "pending": 470
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 0,
-    "weak": 344
+    "weak": 351
   },
   "serperVerification": {
     "rushMode": true,
@@ -268,38 +272,35 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-08T13:13:35.072Z"
+    "ranAt": "2026-12-09T00:10:30.278Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2583,
-    "eligibleCount": 8,
-    "queueSize": 8,
-    "verified": 8,
+    "pendingCount": 2577,
+    "eligibleCount": 5,
+    "queueSize": 5,
+    "verified": 5,
     "channelVerified": {
-      "online": 0,
-      "wiki": 8,
+      "online": 1,
+      "wiki": 4,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
-      "watch": 8,
+      "pass": 2,
+      "watch": 3,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Drunken Goddess Reflux",
-      "Guns of Eschaton",
-      "Fart Together",
-      "Steel Wolverines: Modern Armored Combat",
-      "Unharvest",
-      "TROLLHEIM: GNOMES",
-      "Muri: Wildwoods",
-      "Sushi On Wheels"
+      "Toys Cleaning ASMR",
+      "street league football",
+      "Gunfire Reborn - Lunar Melody",
+      "Jurassic World Evolution 3: Sanctuary Expansion",
+      "Alt Video - Personal Retro Video Store"
     ],
-    "ranAt": "2026-12-08T13:13:35.636Z"
+    "ranAt": "2026-12-09T00:10:30.813Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -321,7 +322,7 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-08T13:13:36.383Z"
+    "ranAt": "2026-12-09T00:10:31.622Z"
   },
   "channelOpportunityCounts": {
     "online": {
@@ -330,7 +331,7 @@
       "recommended": 0
     },
     "wiki": {
-      "validated": 7,
+      "validated": 8,
       "rising": 0,
       "recommended": 0
     },
@@ -367,20 +368,20 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 32,
-      "wiki": 71
+      "online": 33,
+      "wiki": 74
     },
     "pendingByTier": {
-      "strong": 32,
-      "secondary": 14,
-      "strategic": 57
+      "strong": 34,
+      "secondary": 17,
+      "strategic": 56
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-08T13:13:36.805Z"
+    "ranAt": "2026-12-09T00:10:32.013Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-08T13:13:37.002Z",
+    "checkedAt": "2026-12-09T00:10:32.115Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
@@ -417,7 +418,7 @@
         "planSearchesLeft": 170,
         "totalSearchesLeft": 170,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-08T13:13:37.002Z",
+        "checkedAt": "2026-12-09T00:10:32.114Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -454,31 +455,42 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 1,
-    "remainingAtStart": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "remainingAtStart": 10,
+    "queueSize": 107,
+    "verified": 10,
     "errors": 0,
-    "quotaStopped": false,
+    "quotaStopped": true,
     "tierCounts": {
-      "strong": 0,
+      "strong": 10,
       "secondary": 0,
       "strategic": 0
     },
     "channelVerified": {
-      "online": 0,
-      "wiki": 0,
+      "online": 9,
+      "wiki": 1,
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 32,
-      "secondary": 14,
-      "strategic": 57
+      "strong": 24,
+      "secondary": 17,
+      "strategic": 56
     },
     "pendingByChannel": {
-      "online": 32,
-      "wiki": 71
+      "online": 24,
+      "wiki": 73
     },
-    "verifiedNames": [],
+    "verifiedNames": [
+      "ASMR Halloween Makeover",
+      "Break The Noob Completely!",
+      "My Little Kingdom",
+      "RACE: Rocket Arena Car Extreme",
+      "Symptoms of Devotion",
+      "Trauma lab",
+      "Ragdoll sandbox",
+      "Toys Cleaning ASMR",
+      "street league football",
+      "Habibi Doll Care"
+    ],
     "caps": {
       "online": 999,
       "wiki": 999,
@@ -490,39 +502,39 @@
         "envName": "SERPAPI_API_KEY",
         "ok": true,
         "error": null,
-        "verified": 0,
+        "verified": 10,
         "channelVerified": {
-          "online": 0,
-          "wiki": 0,
+          "online": 9,
+          "wiki": 1,
           "pending": 0
         },
         "errors": 0,
-        "quotaStopped": false
+        "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-08T13:13:37.523Z"
+    "ranAt": "2026-12-09T00:11:07.742Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 1,
     "month": "2026-12",
-    "monthUsed": 80,
-    "day": "2026-12-08",
+    "monthUsed": 90,
+    "day": "2026-12-09",
     "dayUsed": 10,
     "monthlyLimit": 100,
     "dailyLimit": 10,
     "accounts": {
       "1": {
         "envName": "SERPAPI_API_KEY",
-        "monthUsed": 80,
+        "monthUsed": 90,
         "dayUsed": 10,
         "monthlyLimit": 100,
         "dailyLimit": 10,
-        "updatedAt": "2026-12-08T02:00:24.294Z"
+        "updatedAt": "2026-12-09T00:11:03.389Z"
       }
     },
-    "updatedAt": "2026-12-08T13:13:37.571Z"
+    "updatedAt": "2026-12-09T00:11:07.777Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -555,16 +567,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 32,
-      "wiki": 71
+      "online": 24,
+      "wiki": 73
     },
     "pendingByTier": {
-      "strong": 32,
-      "secondary": 14,
-      "strategic": 57
+      "strong": 24,
+      "secondary": 17,
+      "strategic": 56
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-08T13:13:37.941Z"
+    "ranAt": "2026-12-09T00:11:08.177Z"
   }
 }
