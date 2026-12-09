@@ -4,7 +4,7 @@
     "gameName": "Habibi Doll Care",
     "normalizedName": "habibi doll care",
     "firstSeen": "2026-12-01T02:02:30.613Z",
-    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "lastSeen": "2026-12-09T11:28:42.383Z",
     "status": "new",
     "sources": [
       {
@@ -34,7 +34,7 @@
         "seed": "",
         "windowDays": null,
         "firstSeen": "2026-12-01T02:02:30.613Z",
-        "lastSeen": "2026-12-09T00:10:02.423Z",
+        "lastSeen": "2026-12-09T11:28:42.383Z",
         "currentRank": 37,
         "previousRank": 37,
         "bestRank": 1
@@ -68,7 +68,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "online",
-      "checkedAt": "2026-12-09T00:10:28.904Z",
+      "checkedAt": "2026-12-09T11:29:08.117Z",
       "score": 64,
       "classification": "pass",
       "reasons": [
@@ -105,7 +105,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.412Z",
+      "checkedAt": "2026-12-09T11:29:14.062Z",
       "type": "online",
       "channel": "online",
       "confidence": "high",
@@ -130,7 +130,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.412Z",
+      "checkedAt": "2026-12-09T11:29:14.062Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -144,7 +144,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.412Z",
+      "checkedAt": "2026-12-09T11:29:14.062Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -486,7 +486,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "checkedAt": "2026-12-09T11:29:08.128Z",
       "score": 17,
       "classification": "weak",
       "reasons": [
@@ -522,7 +522,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -548,7 +548,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -562,7 +562,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -608,7 +608,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -676,7 +676,7 @@
     "gameName": "Hela: of Mice & Magic",
     "normalizedName": "hela of mice magic",
     "firstSeen": "2026-12-01T19:15:31.468Z",
-    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "lastSeen": "2026-12-09T11:28:42.383Z",
     "status": "new",
     "sources": [
       {
@@ -838,6 +838,22 @@
         "currentRank": 40,
         "previousRank": null,
         "bestRank": 40
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_38",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/3161310/Hela_of_Mice_Magic/?snr=1_7_7_popularnew_150_38",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-09T11:28:42.383Z",
+        "lastSeen": "2026-12-09T11:28:42.383Z",
+        "currentRank": 38,
+        "previousRank": null,
+        "bestRank": 38
       }
     ],
     "recommendation": "pending",
@@ -868,7 +884,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "checkedAt": "2026-12-09T11:29:08.128Z",
       "score": 17,
       "classification": "weak",
       "reasons": [
@@ -904,7 +920,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -914,7 +930,7 @@
       "onlineSourceCount": 0,
       "onlinePlatformCount": 0,
       "premiumOnlineCount": 0,
-      "wikiSourceCount": 10,
+      "wikiSourceCount": 11,
       "hasWishlistSource": false,
       "reasons": [
         "关键词历史或现有竞争站占位尚未完成确认",
@@ -930,7 +946,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -944,7 +960,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -990,7 +1006,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -1154,7 +1170,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "checkedAt": "2026-12-09T11:29:08.128Z",
       "score": 17,
       "classification": "weak",
       "reasons": [
@@ -1190,7 +1206,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -1216,7 +1232,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1230,7 +1246,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1276,7 +1292,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.075Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -1520,7 +1536,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-09T00:10:28.911Z",
+      "checkedAt": "2026-12-09T11:29:08.128Z",
       "score": 17,
       "classification": "weak",
       "reasons": [
@@ -1556,7 +1572,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.076Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -1582,7 +1598,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.076Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -1596,7 +1612,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.076Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -1642,7 +1658,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.420Z",
+      "checkedAt": "2026-12-09T11:29:14.076Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -1710,7 +1726,7 @@
     "gameName": "KILLDOZER SIMULATOR",
     "normalizedName": "killdozer simulator",
     "firstSeen": "2026-12-01T19:15:31.468Z",
-    "lastSeen": "2026-12-09T00:10:02.423Z",
+    "lastSeen": "2026-12-09T11:28:42.383Z",
     "status": "new",
     "sources": [
       {
@@ -1904,6 +1920,22 @@
         "currentRank": 38,
         "previousRank": null,
         "bestRank": 38
+      },
+      {
+        "key": "steam-popular-new|https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_36",
+        "sourceId": "steam-popular-new",
+        "name": "Steam 热门新发行",
+        "kind": "steam-popular-new",
+        "url": "https://store.steampowered.com/app/2849750/KILLDOZER_SIMULATOR/?snr=1_7_7_popularnew_150_36",
+        "date": "Dec 1, 2026",
+        "growth": "",
+        "seed": "",
+        "windowDays": null,
+        "firstSeen": "2026-12-09T11:28:42.383Z",
+        "lastSeen": "2026-12-09T11:28:42.383Z",
+        "currentRank": 36,
+        "previousRank": null,
+        "bestRank": 36
       }
     ],
     "recommendation": "pending",
@@ -1934,7 +1966,7 @@
     "fast": {
       "modelVersion": 3,
       "profile": "wiki",
-      "checkedAt": "2026-12-09T00:10:28.914Z",
+      "checkedAt": "2026-12-09T11:29:08.132Z",
       "score": 15,
       "classification": "weak",
       "reasons": [
@@ -1970,7 +2002,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "checkedAt": "2026-12-09T11:29:14.083Z",
       "type": "wiki",
       "channel": "wiki",
       "confidence": "high",
@@ -1980,7 +2012,7 @@
       "onlineSourceCount": 0,
       "onlinePlatformCount": 0,
       "premiumOnlineCount": 0,
-      "wikiSourceCount": 12,
+      "wikiSourceCount": 13,
       "hasWishlistSource": false,
       "reasons": [
         "关键词历史或现有竞争站占位尚未完成确认",
@@ -1996,7 +2028,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "checkedAt": "2026-12-09T11:29:14.083Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2010,7 +2042,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "checkedAt": "2026-12-09T11:29:14.083Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2056,7 +2088,7 @@
     },
     "wikiPrelaunch": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.425Z",
+      "checkedAt": "2026-12-09T11:29:14.083Z",
       "score": 0,
       "classification": "weak",
       "reasons": [
@@ -2199,7 +2231,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "type": "pending",
       "channel": "pending",
       "confidence": "low",
@@ -2224,7 +2256,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2238,7 +2270,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2384,7 +2416,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "type": "pending",
       "channel": "pending",
       "confidence": "low",
@@ -2409,7 +2441,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2423,7 +2455,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.427Z",
+      "checkedAt": "2026-12-09T11:29:14.087Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2569,7 +2601,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "checkedAt": "2026-12-09T11:29:14.095Z",
       "type": "pending",
       "channel": "pending",
       "confidence": "low",
@@ -2594,7 +2626,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "checkedAt": "2026-12-09T11:29:14.095Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2608,7 +2640,176 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.432Z",
+      "checkedAt": "2026-12-09T11:29:14.095Z",
+      "weights": {
+        "socialSpread": 0.3,
+        "growthVelocity": 0.25,
+        "searchFormation": 0.15,
+        "contentExpandability": 0.15,
+        "serpGap": 0.1,
+        "nameSafety": 0.05
+      },
+      "components": {
+        "socialSpread": 0,
+        "growthVelocity": 0,
+        "searchFormation": 15,
+        "contentExpandability": 0,
+        "serpGap": 25,
+        "nameSafety": 0
+      },
+      "hardGates": {
+        "externalSpillover": false,
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionOpen": false,
+        "nameSafe": false
+      },
+      "testGates": {
+        "growthVelocity": false,
+        "searchFormation": false,
+        "contentDepth": false,
+        "competitionTestable": false,
+        "nameSafe": false
+      },
+      "testScore": 8,
+      "allowsTest": false,
+      "allowsIndependent": false,
+      "score": 5,
+      "reasons": [
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高"
+      ]
+    },
+    "social": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-01T19:15:56.922Z",
+      "score": 0,
+      "classification": "pending",
+      "confidence": "low",
+      "providers": {
+        "youtube": {},
+        "reddit": {},
+        "x": {},
+        "tiktok": {}
+      },
+      "configuredProviders": [],
+      "checkedProviders": [],
+      "activeProviders": [],
+      "strongProviders": [],
+      "veryStrongProviders": [],
+      "independentProviders": [],
+      "independentCreatorCount": 0,
+      "freshProviders": [],
+      "crossPlatformCount": 0,
+      "hasExternalSpillover": false,
+      "hasSinglePlatformMomentum": false,
+      "singlePlatformMomentum": null,
+      "hasMeasuredEvidence": false,
+      "evidenceStatus": "unknown",
+      "allowsTest": true,
+      "allowsIndependent": false,
+      "reasons": [
+        "尚未完成社媒热度验证"
+      ],
+      "providerErrors": {}
+    },
+    "finalScore": 0,
+    "score": 0,
+    "level": "pending"
+  },
+  {
+    "id": "auto-bWFkaXNvbiBob3Jyb3I",
+    "gameName": "madison horror",
+    "normalizedName": "madison horror",
+    "firstSeen": "2026-12-01T19:15:31.468Z",
+    "lastSeen": "2026-12-09T11:28:42.383Z",
+    "status": "new",
+    "sources": [
+      {
+        "key": "trends-rising-7d-horror-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
+        "sourceId": "trends-rising-7d-horror-game",
+        "name": "Trends上涨 7天 · horror game",
+        "kind": "trends-rising-7d",
+        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
+        "date": "2026-12-09T11:29:01.568Z",
+        "growth": "+50%",
+        "seed": "horror game",
+        "windowDays": 7,
+        "firstSeen": "2026-12-01T19:15:31.468Z",
+        "lastSeen": "2026-12-09T11:28:42.383Z",
+        "currentRank": 10,
+        "previousRank": 5,
+        "bestRank": 5
+      }
+    ],
+    "recommendation": "pending",
+    "discoveryScore": 13,
+    "discoveryLevel": "hot",
+    "seo": {
+      "modelVersion": 5,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待自动搜索意图验证"
+      ]
+    },
+    "fast": {
+      "modelVersion": 3,
+      "status": "pending",
+      "classification": "pending",
+      "score": 0,
+      "reasons": [
+        "等待最新SEO验证后计算快速热度"
+      ]
+    },
+    "siteType": {
+      "modelVersion": 2,
+      "checkedAt": "2026-12-09T11:29:14.100Z",
+      "type": "pending",
+      "channel": "pending",
+      "confidence": "low",
+      "browserPlayable": null,
+      "iframeLikely": null,
+      "embedStatus": "unknown",
+      "onlineSourceCount": 0,
+      "onlinePlatformCount": 0,
+      "premiumOnlineCount": 0,
+      "wikiSourceCount": 0,
+      "hasWishlistSource": false,
+      "reasons": [
+        "关键词历史或现有竞争站占位尚未完成确认",
+        "缺少多平台、多独立创作者的外溢传播",
+        "24–48小时平台扩散速度不足",
+        "搜索需求尚未形成",
+        "可扩展内容主题不足",
+        "SERP尚未确认是严格空白市场",
+        "名称歧义或实体冲突风险过高",
+        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
+      ]
+    },
+    "marketFreshness": {
+      "modelVersion": 1,
+      "checkedAt": "2026-12-09T11:29:14.100Z",
+      "status": "unknown",
+      "confidence": "low",
+      "reason": "关键词历史或现有竞争站占位尚未完成确认",
+      "keywordFreshness": "unknown",
+      "rising": false,
+      "competitionChecked": false,
+      "dedicatedDomains": [],
+      "contentDomains": [],
+      "allowsIndependent": false,
+      "provisionalNew": false
+    },
+    "opportunity": {
+      "modelVersion": 3,
+      "checkedAt": "2026-12-09T11:29:14.100Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -2738,7 +2939,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "type": "pending",
       "channel": "pending",
       "confidence": "low",
@@ -2763,7 +2964,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -2777,176 +2978,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
-      "weights": {
-        "socialSpread": 0.3,
-        "growthVelocity": 0.25,
-        "searchFormation": 0.15,
-        "contentExpandability": 0.15,
-        "serpGap": 0.1,
-        "nameSafety": 0.05
-      },
-      "components": {
-        "socialSpread": 0,
-        "growthVelocity": 0,
-        "searchFormation": 15,
-        "contentExpandability": 0,
-        "serpGap": 25,
-        "nameSafety": 0
-      },
-      "hardGates": {
-        "externalSpillover": false,
-        "growthVelocity": false,
-        "searchFormation": false,
-        "contentDepth": false,
-        "competitionOpen": false,
-        "nameSafe": false
-      },
-      "testGates": {
-        "growthVelocity": false,
-        "searchFormation": false,
-        "contentDepth": false,
-        "competitionTestable": false,
-        "nameSafe": false
-      },
-      "testScore": 8,
-      "allowsTest": false,
-      "allowsIndependent": false,
-      "score": 5,
-      "reasons": [
-        "缺少多平台、多独立创作者的外溢传播",
-        "24–48小时平台扩散速度不足",
-        "搜索需求尚未形成",
-        "可扩展内容主题不足",
-        "SERP尚未确认是严格空白市场",
-        "名称歧义或实体冲突风险过高"
-      ]
-    },
-    "social": {
-      "modelVersion": 3,
-      "checkedAt": "2026-12-01T19:15:56.922Z",
-      "score": 0,
-      "classification": "pending",
-      "confidence": "low",
-      "providers": {
-        "youtube": {},
-        "reddit": {},
-        "x": {},
-        "tiktok": {}
-      },
-      "configuredProviders": [],
-      "checkedProviders": [],
-      "activeProviders": [],
-      "strongProviders": [],
-      "veryStrongProviders": [],
-      "independentProviders": [],
-      "independentCreatorCount": 0,
-      "freshProviders": [],
-      "crossPlatformCount": 0,
-      "hasExternalSpillover": false,
-      "hasSinglePlatformMomentum": false,
-      "singlePlatformMomentum": null,
-      "hasMeasuredEvidence": false,
-      "evidenceStatus": "unknown",
-      "allowsTest": true,
-      "allowsIndependent": false,
-      "reasons": [
-        "尚未完成社媒热度验证"
-      ],
-      "providerErrors": {}
-    },
-    "finalScore": 0,
-    "score": 0,
-    "level": "pending"
-  },
-  {
-    "id": "auto-bWFkaXNvbiBob3Jyb3I",
-    "gameName": "madison horror",
-    "normalizedName": "madison horror",
-    "firstSeen": "2026-12-01T19:15:31.468Z",
-    "lastSeen": "2026-12-01T19:15:31.468Z",
-    "status": "new",
-    "sources": [
-      {
-        "key": "trends-rising-7d-horror-game|https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
-        "sourceId": "trends-rising-7d-horror-game",
-        "name": "Trends上涨 7天 · horror game",
-        "kind": "trends-rising-7d",
-        "url": "https://trends.google.com/trends/explore?date=now 7-d&geo=US&q=madison%20horror%20game",
-        "date": "2026-12-01T19:15:50.122Z",
-        "growth": "+50%",
-        "seed": "horror game",
-        "windowDays": 7,
-        "firstSeen": "2026-12-01T19:15:31.468Z",
-        "lastSeen": "2026-12-01T19:15:31.468Z",
-        "currentRank": 5,
-        "previousRank": null,
-        "bestRank": 5
-      }
-    ],
-    "recommendation": "pending",
-    "discoveryScore": 11,
-    "discoveryLevel": "verify",
-    "seo": {
-      "modelVersion": 5,
-      "status": "pending",
-      "classification": "pending",
-      "score": 0,
-      "reasons": [
-        "等待自动搜索意图验证"
-      ]
-    },
-    "fast": {
-      "modelVersion": 3,
-      "status": "pending",
-      "classification": "pending",
-      "score": 0,
-      "reasons": [
-        "等待最新SEO验证后计算快速热度"
-      ]
-    },
-    "siteType": {
-      "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
-      "type": "pending",
-      "channel": "pending",
-      "confidence": "low",
-      "browserPlayable": null,
-      "iframeLikely": null,
-      "embedStatus": "unknown",
-      "onlineSourceCount": 0,
-      "onlinePlatformCount": 0,
-      "premiumOnlineCount": 0,
-      "wikiSourceCount": 0,
-      "hasWishlistSource": false,
-      "reasons": [
-        "关键词历史或现有竞争站占位尚未完成确认",
-        "缺少多平台、多独立创作者的外溢传播",
-        "24–48小时平台扩散速度不足",
-        "搜索需求尚未形成",
-        "可扩展内容主题不足",
-        "SERP尚未确认是严格空白市场",
-        "名称歧义或实体冲突风险过高",
-        "当前来源不足以确认是HTML5在线游戏还是下载型游戏"
-      ]
-    },
-    "marketFreshness": {
-      "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
-      "status": "unknown",
-      "confidence": "low",
-      "reason": "关键词历史或现有竞争站占位尚未完成确认",
-      "keywordFreshness": "unknown",
-      "rising": false,
-      "competitionChecked": false,
-      "dedicatedDomains": [],
-      "contentDomains": [],
-      "allowsIndependent": false,
-      "provisionalNew": false
-    },
-    "opportunity": {
-      "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3108,7 +3140,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3134,7 +3166,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3148,7 +3180,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.435Z",
+      "checkedAt": "2026-12-09T11:29:14.101Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3294,7 +3326,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3320,7 +3352,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3334,7 +3366,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3480,7 +3512,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3506,7 +3538,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3520,7 +3552,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3666,7 +3698,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3692,7 +3724,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3706,7 +3738,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -3852,7 +3884,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -3878,7 +3910,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -3892,7 +3924,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4038,7 +4070,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4064,7 +4096,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4078,7 +4110,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4224,7 +4256,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4250,7 +4282,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4264,7 +4296,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4410,7 +4442,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4436,7 +4468,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4450,7 +4482,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4596,7 +4628,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4622,7 +4654,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4636,7 +4668,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4782,7 +4814,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4808,7 +4840,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -4822,7 +4854,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -4968,7 +5000,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -4994,7 +5026,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5008,7 +5040,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -5154,7 +5186,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -5180,7 +5212,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5194,7 +5226,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -5340,7 +5372,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -5366,7 +5398,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5380,7 +5412,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -5526,7 +5558,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -5552,7 +5584,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5566,7 +5598,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -5712,7 +5744,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -5738,7 +5770,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5752,7 +5784,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -5898,7 +5930,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -5924,7 +5956,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -5938,7 +5970,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -6084,7 +6116,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -6110,7 +6142,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -6124,7 +6156,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -6270,7 +6302,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -6296,7 +6328,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -6310,7 +6342,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -6456,7 +6488,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -6482,7 +6514,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -6496,7 +6528,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -6642,7 +6674,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -6668,7 +6700,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -6682,7 +6714,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -6828,7 +6860,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -6854,7 +6886,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -6868,7 +6900,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7014,7 +7046,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7040,7 +7072,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7054,7 +7086,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7200,7 +7232,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7226,7 +7258,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7240,7 +7272,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7386,7 +7418,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7412,7 +7444,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7426,7 +7458,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7572,7 +7604,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7598,7 +7630,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7612,7 +7644,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7758,7 +7790,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7784,7 +7816,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7798,7 +7830,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -7944,7 +7976,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -7970,7 +8002,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -7984,7 +8016,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -8130,7 +8162,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -8156,7 +8188,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -8170,7 +8202,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -8316,7 +8348,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -8342,7 +8374,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -8356,7 +8388,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -8502,7 +8534,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -8528,7 +8560,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -8542,7 +8574,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -8688,7 +8720,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -8714,7 +8746,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -8728,7 +8760,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
@@ -8874,7 +8906,7 @@
     },
     "siteType": {
       "modelVersion": 2,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "type": "online",
       "channel": "online",
       "confidence": "medium",
@@ -8900,7 +8932,7 @@
     },
     "marketFreshness": {
       "modelVersion": 1,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "status": "unknown",
       "confidence": "low",
       "reason": "关键词历史或现有竞争站占位尚未完成确认",
@@ -8914,7 +8946,7 @@
     },
     "opportunity": {
       "modelVersion": 3,
-      "checkedAt": "2026-12-09T00:11:08.442Z",
+      "checkedAt": "2026-12-09T11:29:14.111Z",
       "weights": {
         "socialSpread": 0.3,
         "growthVelocity": 0.25,
