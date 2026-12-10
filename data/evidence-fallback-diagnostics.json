@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T03:01:07.264Z",
+  "generatedAt": "2026-12-10T18:10:22.080Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2568,
+  "pendingSeo": 2567,
   "channelCounts": {
-    "pending": 467,
-    "wiki": 12,
-    "online": 2089
+    "pending": 466,
+    "wiki": 16,
+    "online": 2085
   },
   "fastClassCounts": {
-    "pending:pending": 467,
-    "wiki:pending": 12,
-    "online:pending": 2089
+    "pending:pending": 466,
+    "wiki:pending": 16,
+    "online:pending": 2085
   },
   "strategicCounts": {
-    "pending:0": 466,
+    "pending:0": 465,
     "wiki:0": 1,
-    "online:2": 63,
-    "online:1": 2026,
-    "wiki:1": 11,
+    "online:2": 61,
+    "online:1": 2024,
+    "wiki:1": 15,
     "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2080
+      "count": 2077
     },
     {
       "id": "itch-new-feed",
-      "count": 2078
+      "count": 2075
     },
     {
       "id": "itch-newest-web",
-      "count": 2075
+      "count": 2072
     },
     {
       "id": "trends-rising-7d",
@@ -39,11 +39,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 278
+      "count": 275
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 191
+      "count": 192
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -59,30 +59,30 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 84
+      "count": 83
     },
     {
       "id": "itch-new-popular-web",
-      "count": 64
+      "count": 63
     },
     {
       "id": "itch-popular",
-      "count": 64
+      "count": 63
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 62
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 12
-    },
-    {
-      "id": "steam-new",
-      "count": 12
+      "count": 60
     },
     {
       "id": "steam-popular-new",
+      "count": 15
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 11
+    },
+    {
+      "id": "steam-new",
       "count": 11
     },
     {
@@ -92,10 +92,6 @@
     {
       "id": "itch-featured",
       "count": 8
-    },
-    {
-      "id": "y8-new",
-      "count": 2
     },
     {
       "id": "lagged-new",
@@ -115,24 +111,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "Magnitudle",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 14,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
-      ]
-    },
     {
       "name": "AI로 시험 통과하기",
       "channel": "online",
@@ -1057,6 +1035,25 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "One More Rock! - Demo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-new-feed"
       ]
     }
   ]
