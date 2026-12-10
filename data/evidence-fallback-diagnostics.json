@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T11:29:10.242Z",
+  "generatedAt": "2026-12-10T03:01:07.264Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2574,
+  "pendingSeo": 2568,
   "channelCounts": {
-    "pending": 473,
+    "pending": 467,
     "wiki": 12,
     "online": 2089
   },
   "fastClassCounts": {
-    "pending:pending": 473,
+    "pending:pending": 467,
     "wiki:pending": 12,
     "online:pending": 2089
   },
@@ -18,7 +18,7 @@
     "online:2": 63,
     "online:1": 2026,
     "wiki:1": 11,
-    "pending:1": 7
+    "pending:1": 1
   },
   "topSources": [
     {
@@ -43,7 +43,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 189
+      "count": 191
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -51,7 +51,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 116
+      "count": 118
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -59,11 +59,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 86
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
-      "count": 64
+      "count": 84
     },
     {
       "id": "itch-new-popular-web",
@@ -74,12 +70,8 @@
       "count": 64
     },
     {
-      "id": "itch-featured-feed",
-      "count": 14
-    },
-    {
-      "id": "itch-featured",
-      "count": 14
+      "id": "trends-rising-30d-itch-io",
+      "count": 62
     },
     {
       "id": "steam-latest-indie",
@@ -92,6 +84,14 @@
     {
       "id": "steam-popular-new",
       "count": 11
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 8
+    },
+    {
+      "id": "itch-featured",
+      "count": 8
     },
     {
       "id": "y8-new",
@@ -116,14 +116,14 @@
   ],
   "samples": [
     {
-      "name": "Deadspan: Outpost",
+      "name": "Magnitudle",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 14,
       "platforms": 2,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 4,
       "sourceIds": [
