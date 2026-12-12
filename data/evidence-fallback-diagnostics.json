@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-12T03:22:37.610Z",
+  "generatedAt": "2026-12-12T19:40:02.564Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2558,
+  "pendingSeo": 2552,
   "channelCounts": {
-    "pending": 502,
-    "wiki": 17,
-    "online": 2039
+    "pending": 504,
+    "wiki": 10,
+    "online": 2038
   },
   "fastClassCounts": {
-    "pending:pending": 502,
-    "wiki:pending": 17,
-    "online:pending": 2039
+    "pending:pending": 504,
+    "wiki:pending": 10,
+    "online:pending": 2038
   },
   "strategicCounts": {
-    "pending:0": 500,
+    "pending:0": 502,
     "wiki:0": 1,
-    "online:2": 61,
+    "online:2": 60,
     "online:1": 1978,
-    "wiki:1": 16,
+    "wiki:1": 9,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2031
+      "count": 2030
     },
     {
       "id": "itch-new-feed",
-      "count": 2029
+      "count": 2028
     },
     {
       "id": "itch-newest-web",
-      "count": 2026
+      "count": 2025
     },
     {
       "id": "trends-rising-7d",
-      "count": 449
+      "count": 450
     },
     {
       "id": "trends-rising-30d",
-      "count": 288
+      "count": 291
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 214
+      "count": 217
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 171
+      "count": 170
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 121
+      "count": 123
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -59,43 +59,43 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 83
+      "count": 82
     },
     {
       "id": "itch-new-popular-web",
-      "count": 62
+      "count": 61
     },
     {
       "id": "itch-popular",
-      "count": 62
+      "count": 61
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 59
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 16
+      "count": 60
     },
     {
       "id": "steam-latest-indie",
-      "count": 12
+      "count": 10
     },
     {
       "id": "steam-new",
-      "count": 12
+      "count": 10
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 9
     },
     {
       "id": "itch-featured-feed",
-      "count": 9
+      "count": 8
     },
     {
       "id": "itch-featured",
-      "count": 9
+      "count": 8
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
       "id": "steam-top-wishlist",
@@ -116,21 +116,19 @@
   ],
   "samples": [
     {
-      "name": "Arrow Escape",
+      "name": "Tablanette",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 14,
+      "discoveryScore": 12,
       "platforms": 2,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 2,
-      "sourceCount": 4,
+      "sourceCount": 2,
       "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "y8-new"
+        "y8-new",
+        "lagged-new"
       ]
     },
     {
