@@ -1,89 +1,89 @@
 {
-  "generatedAt": "2026-12-11T09:15:44.836Z",
+  "generatedAt": "2026-12-12T03:22:37.610Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2563,
+  "pendingSeo": 2558,
   "channelCounts": {
-    "pending": 497,
-    "wiki": 18,
-    "online": 2048
+    "pending": 502,
+    "wiki": 17,
+    "online": 2039
   },
   "fastClassCounts": {
-    "pending:pending": 497,
-    "wiki:pending": 18,
-    "online:pending": 2048
+    "pending:pending": 502,
+    "wiki:pending": 17,
+    "online:pending": 2039
   },
   "strategicCounts": {
-    "pending:0": 495,
+    "pending:0": 500,
     "wiki:0": 1,
-    "online:1": 1989,
-    "online:2": 59,
-    "wiki:1": 17,
+    "online:2": 61,
+    "online:1": 1978,
+    "wiki:1": 16,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2039
+      "count": 2031
     },
     {
       "id": "itch-new-feed",
-      "count": 2037
+      "count": 2029
     },
     {
       "id": "itch-newest-web",
-      "count": 2034
+      "count": 2026
     },
     {
       "id": "trends-rising-7d",
-      "count": 442
+      "count": 449
     },
     {
       "id": "trends-rising-30d",
-      "count": 289
+      "count": 288
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 207
+      "count": 214
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 172
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
-      "count": 122
+      "count": 171
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 118
+      "count": 121
+    },
+    {
+      "id": "trends-rising-30d-horror-game",
+      "count": 119
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 82
+      "count": 83
     },
     {
       "id": "itch-new-popular-web",
-      "count": 61
+      "count": 62
     },
     {
       "id": "itch-popular",
-      "count": 61
+      "count": 62
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 60
+      "count": 59
     },
     {
       "id": "steam-popular-new",
-      "count": 17
+      "count": 16
     },
     {
       "id": "steam-latest-indie",
-      "count": 11
+      "count": 12
     },
     {
       "id": "steam-new",
-      "count": 11
+      "count": 12
     },
     {
       "id": "itch-featured-feed",
@@ -95,10 +95,14 @@
     },
     {
       "id": "lagged-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "steam-top-wishlist",
+      "count": 1
+    },
+    {
+      "id": "y8-new",
       "count": 1
     },
     {
@@ -112,6 +116,24 @@
   ],
   "samples": [
     {
+      "name": "Arrow Escape",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
+      ]
+    },
+    {
       "name": "Bagan Empire",
       "channel": "online",
       "fastClass": "pending",
@@ -120,6 +142,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "PRIMARY K.O. Demo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -1001,44 +1042,6 @@
     },
     {
       "name": "Living Scraps",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Alizel",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Asteroid Incremental",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
