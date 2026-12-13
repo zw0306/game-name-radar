@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-12T19:40:02.564Z",
+  "generatedAt": "2026-12-13T08:34:41.247Z",
   "totalCandidates": 3000,
   "pendingSeo": 2552,
   "channelCounts": {
-    "pending": 504,
-    "wiki": 10,
-    "online": 2038
+    "pending": 505,
+    "wiki": 8,
+    "online": 2039
   },
   "fastClassCounts": {
-    "pending:pending": 504,
-    "wiki:pending": 10,
-    "online:pending": 2038
+    "pending:pending": 505,
+    "wiki:pending": 8,
+    "online:pending": 2039
   },
   "strategicCounts": {
-    "pending:0": 502,
+    "pending:0": 503,
     "wiki:0": 1,
-    "online:2": 60,
-    "online:1": 1978,
-    "wiki:1": 9,
+    "online:2": 59,
+    "online:1": 1980,
+    "wiki:1": 7,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2030
+      "count": 2032
     },
     {
       "id": "itch-new-feed",
-      "count": 2028
+      "count": 2030
     },
     {
       "id": "itch-newest-web",
-      "count": 2025
+      "count": 2027
     },
     {
       "id": "trends-rising-7d",
@@ -39,7 +39,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 291
+      "count": 293
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -51,7 +51,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 123
+      "count": 126
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -82,10 +82,6 @@
       "count": 10
     },
     {
-      "id": "steam-popular-new",
-      "count": 9
-    },
-    {
       "id": "itch-featured-feed",
       "count": 8
     },
@@ -94,15 +90,15 @@
       "count": 8
     },
     {
+      "id": "steam-popular-new",
+      "count": 7
+    },
+    {
       "id": "lagged-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "steam-top-wishlist",
-      "count": 1
-    },
-    {
-      "id": "y8-new",
       "count": 1
     },
     {
@@ -116,30 +112,14 @@
   ],
   "samples": [
     {
-      "name": "Tablanette",
+      "name": "PRIMARY K.O. Demo",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
-    {
-      "name": "Bagan Empire",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 9,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -151,14 +131,14 @@
       ]
     },
     {
-      "name": "PRIMARY K.O. Demo",
+      "name": "Bagan Empire",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -1047,6 +1027,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Alizel",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
