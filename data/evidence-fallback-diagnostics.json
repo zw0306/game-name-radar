@@ -1,46 +1,45 @@
 {
-  "generatedAt": "2026-12-16T06:33:52.412Z",
+  "generatedAt": "2026-12-16T17:58:00.625Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2558,
+  "pendingSeo": 2555,
   "channelCounts": {
-    "pending": 506,
-    "wiki": 12,
-    "online": 2040
+    "pending": 505,
+    "wiki": 8,
+    "online": 2042
   },
   "fastClassCounts": {
-    "pending:pending": 506,
-    "wiki:pending": 12,
-    "online:pending": 2040
+    "pending:pending": 505,
+    "wiki:pending": 8,
+    "online:pending": 2042
   },
   "strategicCounts": {
-    "pending:0": 503,
+    "pending:0": 502,
     "wiki:0": 3,
-    "wiki:1": 8,
     "online:2": 56,
-    "wiki:2": 1,
-    "online:1": 1984,
+    "online:1": 1986,
+    "wiki:1": 5,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2033
+      "count": 2036
     },
     {
       "id": "itch-new-feed",
-      "count": 2031
+      "count": 2034
     },
     {
       "id": "itch-newest-web",
-      "count": 2027
+      "count": 2030
     },
     {
       "id": "trends-rising-7d",
-      "count": 451
+      "count": 450
     },
     {
       "id": "trends-rising-30d",
-      "count": 294
+      "count": 292
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -48,7 +47,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 165
+      "count": 164
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -56,15 +55,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 112
+      "count": 110
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 84
+      "count": 83
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 66
+      "count": 65
     },
     {
       "id": "itch-new-popular-web",
@@ -75,14 +74,6 @@
       "count": 58
     },
     {
-      "id": "steam-latest-indie",
-      "count": 11
-    },
-    {
-      "id": "steam-new",
-      "count": 11
-    },
-    {
       "id": "itch-featured-feed",
       "count": 9
     },
@@ -91,8 +82,16 @@
       "count": 9
     },
     {
+      "id": "steam-latest-indie",
+      "count": 9
+    },
+    {
+      "id": "steam-new",
+      "count": 9
+    },
+    {
       "id": "steam-popular-new",
-      "count": 8
+      "count": 5
     },
     {
       "id": "steam-top-wishlist",
@@ -101,14 +100,6 @@
     {
       "id": "lagged-new",
       "count": 2
-    },
-    {
-      "id": "newgrounds-daily-top",
-      "count": 1
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 1
     },
     {
       "id": "crazygames-new",
@@ -121,21 +112,22 @@
   ],
   "samples": [
     {
-      "name": "THE HIGH HOUSE",
+      "name": "bbnexdo跳跳高",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 2,
+      "discoveryScore": 17,
+      "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 6,
+      "nameRisk": 5,
       "strategicCount": 2,
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
         "itch-new-popular-web",
-        "itch-popular",
-        "newgrounds-daily-top",
-        "newgrounds-top"
+        "itch-popular"
       ]
     },
     {
