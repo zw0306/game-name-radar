@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-17T00:05:06.190Z",
+  "generatedAt": "2026-12-17T05:52:13.163Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2553,
+  "pendingSeo": 2551,
   "channelCounts": {
-    "pending": 507,
-    "wiki": 8,
-    "online": 2038
+    "pending": 509,
+    "wiki": 6,
+    "online": 2036
   },
   "fastClassCounts": {
-    "pending:pending": 507,
-    "wiki:pending": 8,
-    "online:pending": 2038
+    "pending:pending": 509,
+    "wiki:pending": 6,
+    "online:pending": 2036
   },
   "strategicCounts": {
-    "pending:0": 504,
+    "pending:0": 506,
     "wiki:0": 3,
     "online:2": 55,
     "wiki:2": 1,
-    "online:1": 1983,
-    "wiki:1": 4,
+    "online:1": 1981,
+    "wiki:1": 2,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2032
-    },
-    {
-      "id": "itch-new-feed",
       "count": 2030
     },
     {
+      "id": "itch-new-feed",
+      "count": 2028
+    },
+    {
       "id": "itch-newest-web",
-      "count": 2026
+      "count": 2024
     },
     {
       "id": "trends-rising-7d",
-      "count": 452
+      "count": 454
     },
     {
       "id": "trends-rising-30d",
-      "count": 292
+      "count": 294
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 223
+      "count": 224
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 164
+      "count": 165
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -56,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 111
+      "count": 112
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -64,7 +64,7 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 64
+      "count": 65
     },
     {
       "id": "itch-new-popular-web",
@@ -91,11 +91,11 @@
       "count": 9
     },
     {
-      "id": "steam-popular-new",
-      "count": 5
+      "id": "steam-top-wishlist",
+      "count": 3
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "steam-popular-new",
       "count": 3
     },
     {
