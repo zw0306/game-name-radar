@@ -1,61 +1,61 @@
 {
-  "generatedAt": "2026-12-17T13:04:34.326Z",
+  "generatedAt": "2026-12-17T18:26:34.440Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2549,
+  "pendingSeo": 2550,
   "channelCounts": {
-    "pending": 509,
-    "wiki": 4,
-    "online": 2036
+    "pending": 510,
+    "wiki": 5,
+    "online": 2035
   },
   "fastClassCounts": {
-    "pending:pending": 509,
-    "wiki:pending": 4,
-    "online:pending": 2036
+    "pending:pending": 510,
+    "wiki:pending": 5,
+    "online:pending": 2035
   },
   "strategicCounts": {
-    "pending:0": 506,
+    "pending:0": 500,
     "wiki:0": 3,
-    "online:2": 55,
-    "online:1": 1981,
-    "wiki:1": 1,
-    "pending:1": 3
+    "online:2": 56,
+    "online:1": 1979,
+    "wiki:1": 2,
+    "pending:1": 10
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2030
+      "count": 2029
     },
     {
       "id": "itch-new-feed",
-      "count": 2028
+      "count": 2027
     },
     {
       "id": "itch-newest-web",
-      "count": 2024
+      "count": 2023
     },
     {
       "id": "trends-rising-7d",
-      "count": 454
+      "count": 448
     },
     {
       "id": "trends-rising-30d",
-      "count": 295
+      "count": 287
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 224
+      "count": 222
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 165
+      "count": 161
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 127
+      "count": 124
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 112
+      "count": 107
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -67,19 +67,19 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 57
+      "count": 58
     },
     {
       "id": "itch-popular",
-      "count": 57
+      "count": 58
     },
     {
       "id": "itch-featured-feed",
-      "count": 9
+      "count": 16
     },
     {
       "id": "itch-featured",
-      "count": 9
+      "count": 16
     },
     {
       "id": "steam-latest-indie",
@@ -94,12 +94,12 @@
       "count": 3
     },
     {
-      "id": "lagged-new",
+      "id": "steam-popular-new",
       "count": 2
     },
     {
-      "id": "steam-popular-new",
-      "count": 1
+      "id": "lagged-new",
+      "count": 2
     },
     {
       "id": "crazygames-new",
@@ -111,6 +111,25 @@
     }
   ],
   "samples": [
+    {
+      "name": "HamstRr Run & Roam Demo",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
     {
       "name": "bbnexdo跳跳高",
       "channel": "online",
@@ -1020,25 +1039,6 @@
     },
     {
       "name": "Project Hail Meowy",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Living Scraps",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
