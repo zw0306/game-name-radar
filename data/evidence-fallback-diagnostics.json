@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-17T18:26:34.440Z",
+  "generatedAt": "2026-12-17T22:48:53.948Z",
   "totalCandidates": 3000,
   "pendingSeo": 2550,
   "channelCounts": {
-    "pending": 510,
-    "wiki": 5,
-    "online": 2035
+    "pending": 505,
+    "wiki": 7,
+    "online": 2038
   },
   "fastClassCounts": {
-    "pending:pending": 510,
-    "wiki:pending": 5,
-    "online:pending": 2035
+    "pending:pending": 505,
+    "wiki:pending": 7,
+    "online:pending": 2038
   },
   "strategicCounts": {
-    "pending:0": 500,
+    "pending:0": 501,
     "wiki:0": 3,
-    "online:2": 56,
-    "online:1": 1979,
-    "wiki:1": 2,
-    "pending:1": 10
+    "online:2": 55,
+    "online:1": 1983,
+    "wiki:1": 4,
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2029
+      "count": 2028
     },
     {
       "id": "itch-new-feed",
-      "count": 2027
+      "count": 2026
     },
     {
       "id": "itch-newest-web",
-      "count": 2023
+      "count": 2022
     },
     {
       "id": "trends-rising-7d",
-      "count": 448
+      "count": 449
     },
     {
       "id": "trends-rising-30d",
@@ -43,7 +43,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 222
+      "count": 223
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -67,19 +67,19 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 58
+      "count": 57
     },
     {
       "id": "itch-popular",
-      "count": 58
+      "count": 57
     },
     {
       "id": "itch-featured-feed",
-      "count": 16
+      "count": 10
     },
     {
       "id": "itch-featured",
-      "count": 16
+      "count": 10
     },
     {
       "id": "steam-latest-indie",
@@ -90,12 +90,20 @@
       "count": 8
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 3
+      "id": "steam-popular-new",
+      "count": 4
     },
     {
-      "id": "steam-popular-new",
-      "count": 2
+      "id": "newgrounds-daily-top",
+      "count": 4
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 4
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 3
     },
     {
       "id": "lagged-new",
