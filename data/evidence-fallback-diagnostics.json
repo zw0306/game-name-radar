@@ -1,24 +1,23 @@
 {
-  "generatedAt": "2026-12-18T02:19:46.050Z",
+  "generatedAt": "2026-12-18T09:35:50.539Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2551,
+  "pendingSeo": 2548,
   "channelCounts": {
     "pending": 505,
-    "wiki": 8,
+    "wiki": 5,
     "online": 2038
   },
   "fastClassCounts": {
     "pending:pending": 505,
-    "wiki:pending": 8,
+    "wiki:pending": 5,
     "online:pending": 2038
   },
   "strategicCounts": {
     "pending:0": 504,
     "wiki:0": 3,
-    "online:2": 55,
-    "wiki:2": 1,
-    "online:1": 1983,
-    "wiki:1": 4,
+    "online:2": 56,
+    "online:1": 1982,
+    "wiki:1": 2,
     "pending:1": 1
   },
   "topSources": [
@@ -76,11 +75,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 10
+      "count": 9
     },
     {
       "id": "steam-new",
-      "count": 10
+      "count": 9
     },
     {
       "id": "itch-featured-feed",
@@ -91,20 +90,20 @@
       "count": 7
     },
     {
-      "id": "steam-popular-new",
-      "count": 5
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 3
     },
     {
-      "id": "lagged-new",
+      "id": "crazygames-new",
       "count": 2
     },
     {
-      "id": "crazygames-new",
-      "count": 1
+      "id": "steam-popular-new",
+      "count": 2
+    },
+    {
+      "id": "lagged-new",
+      "count": 2
     },
     {
       "id": "poki-new",
@@ -112,6 +111,24 @@
     }
   ],
   "samples": [
+    {
+      "name": "Battleship",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "crazygames-new"
+      ]
+    },
     {
       "name": "HamstRr Run & Roam Demo",
       "channel": "online",
@@ -1028,25 +1045,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Project Hail Meowy",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
