@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:14:49.192Z",
+  "generatedAt": "2026-12-18T21:08:56.580Z",
   "totalCandidates": 3000,
   "pendingSeo": 2547,
   "channelCounts": {
@@ -15,8 +15,8 @@
   "strategicCounts": {
     "pending:0": 497,
     "wiki:0": 3,
-    "online:2": 55,
-    "online:1": 1989,
+    "online:2": 53,
+    "online:1": 1991,
     "wiki:1": 2,
     "pending:1": 1
   },
@@ -43,7 +43,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 220
+      "count": 221
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -51,27 +51,27 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 121
+      "count": 120
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 107
+      "count": 109
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 83
+      "count": 82
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 65
+      "count": 64
     },
     {
       "id": "itch-new-popular-web",
-      "count": 57
+      "count": 55
     },
     {
       "id": "itch-popular",
-      "count": 57
+      "count": 55
     },
     {
       "id": "steam-latest-indie",
@@ -1038,14 +1038,14 @@
       ]
     },
     {
-      "name": "Project Hail Meowy",
+      "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 15,
+      "discoveryScore": 13,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 2,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
