@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-19T12:25:29.587Z",
+  "generatedAt": "2026-12-19T17:38:18.441Z",
   "totalCandidates": 3000,
   "pendingSeo": 2548,
   "channelCounts": {
-    "pending": 504,
+    "pending": 506,
     "wiki": 5,
-    "online": 2039
+    "online": 2037
   },
   "fastClassCounts": {
-    "pending:pending": 504,
+    "pending:pending": 506,
     "wiki:pending": 5,
-    "online:pending": 2039
+    "online:pending": 2037
   },
   "strategicCounts": {
-    "pending:0": 503,
+    "pending:0": 502,
     "wiki:0": 3,
-    "online:2": 54,
-    "online:1": 1985,
+    "online:2": 53,
+    "online:1": 1984,
     "wiki:1": 2,
-    "pending:1": 1
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2032
+      "count": 2031
     },
     {
       "id": "itch-new-feed",
-      "count": 2030
+      "count": 2029
     },
     {
       "id": "itch-newest-web",
-      "count": 2026
+      "count": 2025
     },
     {
       "id": "trends-rising-7d",
-      "count": 451
+      "count": 450
     },
     {
       "id": "trends-rising-30d",
-      "count": 283
+      "count": 281
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 222
+      "count": 220
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -51,11 +51,11 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 118
+      "count": 116
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 110
+      "count": 109
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -74,6 +74,14 @@
       "count": 55
     },
     {
+      "id": "itch-featured-feed",
+      "count": 10
+    },
+    {
+      "id": "itch-featured",
+      "count": 10
+    },
+    {
       "id": "steam-latest-indie",
       "count": 9
     },
@@ -82,19 +90,7 @@
       "count": 9
     },
     {
-      "id": "itch-featured-feed",
-      "count": 7
-    },
-    {
-      "id": "itch-featured",
-      "count": 7
-    },
-    {
       "id": "steam-top-wishlist",
-      "count": 3
-    },
-    {
-      "id": "lagged-new",
       "count": 3
     },
     {
@@ -102,8 +98,8 @@
       "count": 2
     },
     {
-      "id": "y8-new",
-      "count": 1
+      "id": "lagged-new",
+      "count": 2
     },
     {
       "id": "crazygames-new",
@@ -115,22 +111,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "Hidden Objects : The Holiday Heist",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 4,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
     {
       "name": "HamstRr Run & Roam Demo",
       "channel": "online",
@@ -1047,6 +1027,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 2,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
