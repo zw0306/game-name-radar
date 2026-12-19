@@ -1,40 +1,44 @@
 {
-  "scannedAt": "2026-12-19T00:29:44.332Z",
+  "scannedAt": "2026-12-19T06:12:06.318Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 171,
+  "totalAdded": 267,
   "sources": [
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 5
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
-      "error": "远程站点返回 429"
+      "total": 36,
+      "added": 36
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "error": "远程站点返回 429"
+      "total": 10,
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 5
+      "added": 2
     },
     {
       "ok": true,
@@ -55,7 +59,7 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
@@ -76,14 +80,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 38
+      "added": 39
     },
     {
       "ok": false,
@@ -102,43 +106,43 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 7,
+      "total": 8,
       "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 9,
-      "added": 2
+      "total": 14,
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 13,
-      "added": 10
+      "total": 11,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 18,
-      "added": 5
+      "total": 19,
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 4,
-      "added": 2
+      "total": 7,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 10,
-      "added": 3
+      "total": 17,
+      "added": 13
     }
   ],
   "seoVerified": 0,
@@ -146,7 +150,7 @@
   "fastModelVersion": 3,
   "fastPassedCount": 86,
   "fastWatchCount": 7,
-  "fastRejectedCount": 358,
+  "fastRejectedCount": 359,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -158,7 +162,7 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 451,
+  "seoPassedCount": 452,
   "trendEligibleCount": 86,
   "trendPendingCount": 86,
   "trendValidatedCount": 57,
@@ -190,7 +194,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-19T00:29:43.172Z",
+    "checkedAt": "2026-12-19T06:12:05.380Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -204,11 +208,11 @@
     "candidatesVerified": 0,
     "errors": 0,
     "monthlyCallLimit": 4000,
-    "updatedAt": "2026-12-19T00:30:09.035Z"
+    "updatedAt": "2026-12-19T06:12:34.657Z"
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 452
+    "evidence-fallback": 453
   },
   "serperConfigured": true,
   "serperUsage": {
@@ -218,7 +222,7 @@
     "dayUsed": 0,
     "totalLimit": 2450,
     "dailyLimit": 2450,
-    "updatedAt": "2026-12-19T00:30:06.725Z",
+    "updatedAt": "2026-12-19T06:12:32.693Z",
     "lastError": "Not enough credits"
   },
   "googleCseConfiguredSlots": 0,
@@ -237,16 +241,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 2122,
-    "wiki": 377,
-    "pending": 501
+    "online": 2123,
+    "wiki": 378,
+    "pending": 499
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 2,
     "watch": 1,
-    "weak": 374
+    "weak": 375
   },
   "serperVerification": {
     "rushMode": true,
@@ -269,12 +273,12 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-19T00:30:06.896Z"
+    "ranAt": "2026-12-19T06:12:32.858Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2549,
+    "pendingCount": 2548,
     "eligibleCount": 1,
     "queueSize": 1,
     "verified": 1,
@@ -291,9 +295,9 @@
       "pending": 0
     },
     "verifiedNames": [
-      "Galaxy Unwritten"
+      "The Backrooms : Threshold"
     ],
-    "ranAt": "2026-12-19T00:30:07.612Z"
+    "ranAt": "2026-12-19T06:12:33.468Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -315,7 +319,7 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-19T00:30:08.673Z"
+    "ranAt": "2026-12-19T06:12:34.372Z"
   },
   "channelOpportunityCounts": {
     "online": {
@@ -362,25 +366,25 @@
     },
     "pendingByChannel": {
       "online": 79,
-      "wiki": 65
+      "wiki": 66
     },
     "pendingByTier": {
       "strong": 86,
       "secondary": 8,
-      "strategic": 50
+      "strategic": 51
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-19T00:30:09.212Z"
+    "ranAt": "2026-12-19T06:12:34.830Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-19T00:30:09.397Z",
+    "checkedAt": "2026-12-19T06:12:35.132Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 1,
     "workingKeys": 1,
     "uniqueAccountCount": 1,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 150,
+    "totalIndependentSearchesLeft": 250,
     "accounts": [
       {
         "accountFingerprint": "ea334463bd86",
@@ -389,9 +393,9 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 100,
-        "totalSearchesLeft": 150,
-        "renewalDate": "2026-12-19"
+        "thisMonthUsage": 0,
+        "totalSearchesLeft": 250,
+        "renewalDate": "2027-01-19"
       }
     ],
     "slots": [
@@ -405,13 +409,13 @@
         "planId": "free",
         "planName": "Free Plan",
         "planMonthlyPrice": 0,
-        "renewalDate": "2026-12-19",
+        "renewalDate": "2027-01-19",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 100,
-        "planSearchesLeft": 150,
-        "totalSearchesLeft": 150,
+        "thisMonthUsage": 0,
+        "planSearchesLeft": 250,
+        "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-19T00:30:09.397Z",
+        "checkedAt": "2026-12-19T06:12:35.131Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -466,11 +470,11 @@
     "pendingByTier": {
       "strong": 86,
       "secondary": 8,
-      "strategic": 50
+      "strategic": 51
     },
     "pendingByChannel": {
       "online": 79,
-      "wiki": 65
+      "wiki": 66
     },
     "verifiedNames": [],
     "caps": {
@@ -494,7 +498,7 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-19T00:30:10.026Z"
+    "ranAt": "2026-12-19T06:12:35.725Z"
   },
   "serpApiConfiguredSlots": 1,
   "serpApiPoolUsage": {
@@ -516,7 +520,7 @@
         "updatedAt": "2026-12-10T03:01:33.005Z"
       }
     },
-    "updatedAt": "2026-12-19T00:30:10.080Z"
+    "updatedAt": "2026-12-19T06:12:35.768Z"
   },
   "searchApiConfigured": false,
   "searchApiTrendsUsage": {
@@ -550,15 +554,15 @@
     },
     "pendingByChannel": {
       "online": 79,
-      "wiki": 65
+      "wiki": 66
     },
     "pendingByTier": {
       "strong": 86,
       "secondary": 8,
-      "strategic": 50
+      "strategic": 51
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-19T00:30:10.586Z"
+    "ranAt": "2026-12-19T06:12:36.226Z"
   }
 }
