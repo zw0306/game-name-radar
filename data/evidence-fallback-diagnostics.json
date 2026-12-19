@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-19T17:38:18.441Z",
+  "generatedAt": "2026-12-19T21:17:50.812Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2548,
+  "pendingSeo": 2554,
   "channelCounts": {
-    "pending": 506,
+    "pending": 510,
     "wiki": 5,
-    "online": 2037
+    "online": 2039
   },
   "fastClassCounts": {
-    "pending:pending": 506,
+    "pending:pending": 510,
     "wiki:pending": 5,
-    "online:pending": 2037
+    "online:pending": 2039
   },
   "strategicCounts": {
-    "pending:0": 502,
+    "pending:0": 503,
     "wiki:0": 3,
     "online:2": 53,
-    "online:1": 1984,
+    "online:1": 1986,
     "wiki:1": 2,
-    "pending:1": 4
+    "pending:1": 7
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2031
-    },
-    {
-      "id": "itch-new-feed",
       "count": 2029
     },
     {
+      "id": "itch-new-feed",
+      "count": 2027
+    },
+    {
       "id": "itch-newest-web",
-      "count": 2025
+      "count": 2023
     },
     {
       "id": "trends-rising-7d",
@@ -39,7 +39,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 281
+      "count": 282
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -55,7 +55,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 109
+      "count": 110
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -75,11 +75,11 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 10
+      "count": 13
     },
     {
       "id": "itch-featured",
-      "count": 10
+      "count": 13
     },
     {
       "id": "steam-latest-indie",
@@ -88,6 +88,14 @@
     {
       "id": "steam-new",
       "count": 9
+    },
+    {
+      "id": "newgrounds-daily-top",
+      "count": 4
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 4
     },
     {
       "id": "steam-top-wishlist",
@@ -120,6 +128,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Pop Blackhead — 3D Nose Blackhead Removal",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -1008,25 +1035,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Ingridible",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
