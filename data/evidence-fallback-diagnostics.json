@@ -1,57 +1,57 @@
 {
-  "generatedAt": "2026-12-19T21:17:50.812Z",
+  "generatedAt": "2026-12-20T00:57:56.133Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2554,
+  "pendingSeo": 2556,
   "channelCounts": {
-    "pending": 510,
+    "pending": 515,
     "wiki": 5,
-    "online": 2039
+    "online": 2036
   },
   "fastClassCounts": {
-    "pending:pending": 510,
+    "pending:pending": 515,
     "wiki:pending": 5,
-    "online:pending": 2039
+    "online:pending": 2036
   },
   "strategicCounts": {
-    "pending:0": 503,
+    "pending:0": 505,
     "wiki:0": 3,
-    "online:2": 53,
-    "online:1": 1986,
+    "online:2": 51,
+    "online:1": 1985,
     "wiki:1": 2,
-    "pending:1": 7
+    "pending:1": 10
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2029
-    },
-    {
-      "id": "itch-new-feed",
       "count": 2027
     },
     {
+      "id": "itch-new-feed",
+      "count": 2025
+    },
+    {
       "id": "itch-newest-web",
-      "count": 2023
+      "count": 2021
     },
     {
       "id": "trends-rising-7d",
-      "count": 450
+      "count": 453
     },
     {
       "id": "trends-rising-30d",
-      "count": 282
+      "count": 283
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 220
+      "count": 221
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 165
+      "count": 166
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 116
+      "count": 117
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -59,7 +59,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 83
+      "count": 84
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -67,19 +67,19 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 55
+      "count": 53
     },
     {
       "id": "itch-popular",
-      "count": 55
+      "count": 53
     },
     {
       "id": "itch-featured-feed",
-      "count": 13
+      "count": 16
     },
     {
       "id": "itch-featured",
-      "count": 13
+      "count": 16
     },
     {
       "id": "steam-latest-indie",
@@ -90,15 +90,15 @@
       "count": 9
     },
     {
+      "id": "steam-top-wishlist",
+      "count": 3
+    },
+    {
       "id": "newgrounds-daily-top",
-      "count": 4
+      "count": 3
     },
     {
       "id": "newgrounds-top",
-      "count": 4
-    },
-    {
-      "id": "steam-top-wishlist",
       "count": 3
     },
     {
@@ -1008,44 +1008,6 @@
       ]
     },
     {
-      "name": "Castle: Build&Defend",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Parcel_Panic_Mutiplayer_test",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
       "fastClass": "pending",
@@ -1060,6 +1022,42 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "The Wormchelor: A Dating Show for Worms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
+    {
+      "name": "Sword Fight",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
         "itch-new-popular-web",
         "itch-popular"
       ]
