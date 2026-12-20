@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-20T06:19:45.586Z",
+  "generatedAt": "2026-12-20T13:19:03.644Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2556,
+  "pendingSeo": 2557,
   "channelCounts": {
-    "pending": 514,
+    "pending": 511,
     "wiki": 5,
-    "online": 2037
+    "online": 2041
   },
   "fastClassCounts": {
-    "pending:pending": 514,
+    "pending:pending": 511,
     "wiki:pending": 5,
-    "online:pending": 2037
+    "online:pending": 2041
   },
   "strategicCounts": {
-    "pending:0": 511,
+    "pending:0": 510,
     "wiki:0": 3,
-    "online:2": 51,
-    "online:1": 1986,
+    "online:1": 1989,
+    "online:2": 52,
     "wiki:1": 2,
-    "pending:1": 3
+    "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2027
+      "count": 2034
     },
     {
       "id": "itch-new-feed",
-      "count": 2025
+      "count": 2032
     },
     {
       "id": "itch-newest-web",
-      "count": 2021
+      "count": 2028
     },
     {
       "id": "trends-rising-7d",
-      "count": 459
+      "count": 457
     },
     {
       "id": "trends-rising-30d",
@@ -43,7 +43,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 219
+      "count": 218
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -51,7 +51,7 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 116
+      "count": 117
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -59,11 +59,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 86
+      "count": 85
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 66
+      "count": 65
     },
     {
       "id": "itch-new-popular-web",
@@ -74,14 +74,6 @@
       "count": 53
     },
     {
-      "id": "itch-featured-feed",
-      "count": 9
-    },
-    {
-      "id": "itch-featured",
-      "count": 9
-    },
-    {
       "id": "steam-latest-indie",
       "count": 9
     },
@@ -90,12 +82,12 @@
       "count": 9
     },
     {
-      "id": "newgrounds-daily-top",
-      "count": 4
+      "id": "itch-featured-feed",
+      "count": 7
     },
     {
-      "id": "newgrounds-top",
-      "count": 4
+      "id": "itch-featured",
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -106,11 +98,15 @@
       "count": 2
     },
     {
+      "id": "crazygames-new",
+      "count": 2
+    },
+    {
       "id": "lagged-new",
       "count": 2
     },
     {
-      "id": "crazygames-new",
+      "id": "y8-new",
       "count": 1
     },
     {
@@ -119,6 +115,22 @@
     }
   ],
   "samples": [
+    {
+      "name": "Escape the Temple of Kukulkan",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 7,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "crazygames-new",
+        "y8-new"
+      ]
+    },
     {
       "name": "Pop Blackhead — 3D Nose Blackhead Removal",
       "channel": "online",
@@ -1042,24 +1054,6 @@
         "itch-popular",
         "itch-featured-feed",
         "itch-featured"
-      ]
-    },
-    {
-      "name": "Sword Fight",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     }
   ]
