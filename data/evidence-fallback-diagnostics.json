@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-20T00:57:56.133Z",
+  "generatedAt": "2026-12-20T06:19:45.586Z",
   "totalCandidates": 3000,
   "pendingSeo": 2556,
   "channelCounts": {
-    "pending": 515,
+    "pending": 514,
     "wiki": 5,
-    "online": 2036
+    "online": 2037
   },
   "fastClassCounts": {
-    "pending:pending": 515,
+    "pending:pending": 514,
     "wiki:pending": 5,
-    "online:pending": 2036
+    "online:pending": 2037
   },
   "strategicCounts": {
-    "pending:0": 505,
+    "pending:0": 511,
     "wiki:0": 3,
     "online:2": 51,
-    "online:1": 1985,
+    "online:1": 1986,
     "wiki:1": 2,
-    "pending:1": 10
+    "pending:1": 3
   },
   "topSources": [
     {
@@ -35,35 +35,35 @@
     },
     {
       "id": "trends-rising-7d",
-      "count": 453
+      "count": 459
     },
     {
       "id": "trends-rising-30d",
-      "count": 283
+      "count": 285
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 221
+      "count": 219
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 166
+      "count": 172
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 117
+      "count": 116
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 110
+      "count": 112
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 84
+      "count": 86
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 65
+      "count": 66
     },
     {
       "id": "itch-new-popular-web",
@@ -75,11 +75,11 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 16
+      "count": 9
     },
     {
       "id": "itch-featured",
-      "count": 16
+      "count": 9
     },
     {
       "id": "steam-latest-indie",
@@ -90,15 +90,15 @@
       "count": 9
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 3
-    },
-    {
       "id": "newgrounds-daily-top",
-      "count": 3
+      "count": 4
     },
     {
       "id": "newgrounds-top",
+      "count": 4
+    },
+    {
+      "id": "steam-top-wishlist",
       "count": 3
     },
     {
@@ -120,14 +120,14 @@
   ],
   "samples": [
     {
-      "name": "HamstRr Run & Roam Demo",
+      "name": "Pop Blackhead — 3D Nose Blackhead Removal",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 17,
+      "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
+      "nameRisk": 3,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -139,14 +139,14 @@
       ]
     },
     {
-      "name": "Pop Blackhead — 3D Nose Blackhead Removal",
+      "name": "HamstRr Run & Roam Demo",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 15,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 3,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
