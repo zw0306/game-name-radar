@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-20T18:22:42.904Z",
+  "generatedAt": "2026-12-20T22:23:50.416Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2556,
+  "pendingSeo": 2555,
   "channelCounts": {
-    "pending": 514,
-    "wiki": 6,
-    "online": 2036
+    "pending": 518,
+    "wiki": 5,
+    "online": 2032
   },
   "fastClassCounts": {
-    "pending:pending": 514,
-    "wiki:pending": 6,
-    "online:pending": 2036
+    "pending:pending": 518,
+    "wiki:pending": 5,
+    "online:pending": 2032
   },
   "strategicCounts": {
-    "pending:0": 513,
+    "pending:0": 517,
     "wiki:0": 3,
-    "online:2": 51,
-    "online:1": 1985,
-    "wiki:1": 3,
+    "online:2": 50,
+    "online:1": 1982,
+    "wiki:1": 2,
     "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2030
+      "count": 2026
     },
     {
       "id": "itch-new-feed",
-      "count": 2028
+      "count": 2024
     },
     {
       "id": "itch-newest-web",
-      "count": 2024
+      "count": 2020
     },
     {
       "id": "trends-rising-7d",
@@ -39,7 +39,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 288
+      "count": 293
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -55,7 +55,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 112
+      "count": 116
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -63,15 +63,15 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 68
+      "count": 69
     },
     {
       "id": "itch-new-popular-web",
-      "count": 53
+      "count": 52
     },
     {
       "id": "itch-popular",
-      "count": 53
+      "count": 52
     },
     {
       "id": "steam-latest-indie",
@@ -95,7 +95,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "lagged-new",
@@ -981,25 +981,6 @@
       ]
     },
     {
-      "name": "Idle Mage: Conquest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
       "fastClass": "pending",
@@ -1038,6 +1019,24 @@
     },
     {
       "name": "Sword Fight",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Cauldron Cottage",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
