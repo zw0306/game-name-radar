@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-22T01:25:37.298Z",
+  "generatedAt": "2026-12-22T08:53:47.746Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2561,
+  "pendingSeo": 2569,
   "channelCounts": {
-    "pending": 528,
+    "pending": 520,
     "wiki": 5,
-    "online": 2028
+    "online": 2044
   },
   "fastClassCounts": {
-    "pending:pending": 528,
+    "pending:pending": 520,
     "wiki:pending": 5,
-    "online:pending": 2028
+    "online:pending": 2044
   },
   "strategicCounts": {
-    "pending:0": 523,
+    "pending:0": 519,
     "wiki:0": 3,
     "online:2": 48,
-    "online:1": 1980,
+    "online:1": 1996,
     "wiki:1": 2,
-    "pending:1": 5
+    "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2022
+      "count": 2038
     },
     {
       "id": "itch-new-feed",
-      "count": 2021
+      "count": 2037
     },
     {
       "id": "itch-newest-web",
-      "count": 2016
+      "count": 2032
     },
     {
       "id": "trends-rising-7d",
-      "count": 465
+      "count": 464
     },
     {
       "id": "trends-rising-30d",
-      "count": 290
+      "count": 287
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 220
+      "count": 219
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -51,11 +51,11 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 117
+      "count": 115
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 115
+      "count": 114
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -74,20 +74,20 @@
       "count": 50
     },
     {
-      "id": "itch-featured-feed",
-      "count": 11
-    },
-    {
-      "id": "itch-featured",
-      "count": 11
-    },
-    {
       "id": "steam-latest-indie",
       "count": 8
     },
     {
       "id": "steam-new",
       "count": 8
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 7
+    },
+    {
+      "id": "itch-featured",
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -111,25 +111,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "Pop Blackhead — 3D Nose Blackhead Removal",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 3,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
     {
       "name": "HamstRr Run & Roam Demo",
       "channel": "online",
@@ -951,6 +932,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Pop Blackhead — 3D Nose Blackhead Removal",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
