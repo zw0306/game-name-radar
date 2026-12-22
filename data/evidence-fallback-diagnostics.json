@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-22T08:53:47.746Z",
+  "generatedAt": "2026-12-22T16:45:53.991Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2569,
+  "pendingSeo": 2570,
   "channelCounts": {
     "pending": 520,
     "wiki": 5,
-    "online": 2044
+    "online": 2045
   },
   "fastClassCounts": {
     "pending:pending": 520,
     "wiki:pending": 5,
-    "online:pending": 2044
+    "online:pending": 2045
   },
   "strategicCounts": {
-    "pending:0": 519,
+    "pending:0": 518,
     "wiki:0": 3,
     "online:2": 48,
-    "online:1": 1996,
+    "online:1": 1997,
     "wiki:1": 2,
-    "pending:1": 1
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2038
+      "count": 2039
     },
     {
       "id": "itch-new-feed",
-      "count": 2037
+      "count": 2038
     },
     {
       "id": "itch-newest-web",
-      "count": 2032
+      "count": 2033
     },
     {
       "id": "trends-rising-7d",
-      "count": 464
+      "count": 465
     },
     {
       "id": "trends-rising-30d",
-      "count": 287
+      "count": 285
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -47,7 +47,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 176
+      "count": 175
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -55,11 +55,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 114
+      "count": 112
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 88
+      "count": 90
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -74,20 +74,20 @@
       "count": 50
     },
     {
+      "id": "itch-featured-feed",
+      "count": 8
+    },
+    {
+      "id": "itch-featured",
+      "count": 8
+    },
+    {
       "id": "steam-latest-indie",
       "count": 8
     },
     {
       "id": "steam-new",
       "count": 8
-    },
-    {
-      "id": "itch-featured-feed",
-      "count": 7
-    },
-    {
-      "id": "itch-featured",
-      "count": 7
     },
     {
       "id": "steam-top-wishlist",
