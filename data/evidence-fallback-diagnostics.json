@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-21T18:57:20.718Z",
+  "generatedAt": "2026-12-22T01:25:37.298Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2560,
+  "pendingSeo": 2561,
   "channelCounts": {
-    "pending": 524,
+    "pending": 528,
     "wiki": 5,
-    "online": 2031
+    "online": 2028
   },
   "fastClassCounts": {
-    "pending:pending": 524,
+    "pending:pending": 528,
     "wiki:pending": 5,
-    "online:pending": 2031
+    "online:pending": 2028
   },
   "strategicCounts": {
-    "pending:0": 522,
+    "pending:0": 523,
     "wiki:0": 3,
-    "online:2": 50,
-    "online:1": 1981,
+    "online:2": 48,
+    "online:1": 1980,
     "wiki:1": 2,
-    "pending:1": 2
+    "pending:1": 5
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2025
+      "count": 2022
     },
     {
       "id": "itch-new-feed",
-      "count": 2023
+      "count": 2021
     },
     {
       "id": "itch-newest-web",
-      "count": 2019
+      "count": 2016
     },
     {
       "id": "trends-rising-7d",
@@ -39,19 +39,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 292
+      "count": 290
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 222
+      "count": 220
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 174
+      "count": 176
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 118
+      "count": 117
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -63,23 +63,23 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 69
+      "count": 68
     },
     {
       "id": "itch-new-popular-web",
-      "count": 52
+      "count": 50
     },
     {
       "id": "itch-popular",
-      "count": 52
+      "count": 50
     },
     {
       "id": "itch-featured-feed",
-      "count": 8
+      "count": 11
     },
     {
       "id": "itch-featured",
-      "count": 8
+      "count": 11
     },
     {
       "id": "steam-latest-indie",
@@ -962,25 +962,6 @@
       ]
     },
     {
-      "name": "Golem Quest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Your Werewolf Bully Accidentally Claims You As Her Mate",
       "channel": "online",
       "fastClass": "pending",
@@ -1036,21 +1017,39 @@
       ]
     },
     {
-      "name": "Cauldron Cottage",
+      "name": "Dance of Elements",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
+      "discoveryScore": 14,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
+      "nameRisk": 6,
+      "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
         "itch-new-popular-web",
-        "itch-popular"
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Deblock",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
       ]
     }
   ]
