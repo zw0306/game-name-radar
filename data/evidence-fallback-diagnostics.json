@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:16:59.499Z",
+  "generatedAt": "2026-12-23T22:56:15.255Z",
   "totalCandidates": 3000,
   "pendingSeo": 2578,
   "channelCounts": {
@@ -15,31 +15,31 @@
   "strategicCounts": {
     "pending:0": 516,
     "wiki:0": 3,
-    "online:2": 50,
-    "online:1": 2006,
+    "online:2": 48,
+    "online:1": 2008,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2048
+      "count": 2050
     },
     {
       "id": "itch-new-feed",
-      "count": 2047
+      "count": 2049
     },
     {
       "id": "itch-newest-web",
-      "count": 2042
+      "count": 2045
     },
     {
       "id": "trends-rising-7d",
-      "count": 464
+      "count": 463
     },
     {
       "id": "trends-rising-30d",
-      "count": 283
+      "count": 285
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -55,15 +55,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 107
+      "count": 108
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 92
+      "count": 91
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 70
+      "count": 71
     },
     {
       "id": "itch-new-popular-web",
@@ -90,23 +90,15 @@
       "count": 8
     },
     {
-      "id": "lagged-new",
-      "count": 4
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 3
     },
     {
-      "id": "y8-new",
+      "id": "lagged-new",
       "count": 2
     },
     {
       "id": "steam-popular-new",
-      "count": 1
-    },
-    {
-      "id": "crazygames-new",
       "count": 1
     },
     {
@@ -115,38 +107,6 @@
     }
   ],
   "samples": [
-    {
-      "name": "Snowdrop Studio",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
-    {
-      "name": "Santa Clicker",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
     {
       "name": "HamstRr Run & Roam Demo",
       "channel": "online",
@@ -1050,6 +1010,42 @@
         "itch-new",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Dance of Elements",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Deblock",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
       ]
     }
   ]
