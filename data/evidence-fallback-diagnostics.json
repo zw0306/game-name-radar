@@ -1,65 +1,65 @@
 {
-  "generatedAt": "2026-12-24T18:44:46.964Z",
+  "generatedAt": "2026-12-24T23:27:48.830Z",
   "totalCandidates": 3000,
   "pendingSeo": 2577,
   "channelCounts": {
-    "pending": 525,
+    "pending": 520,
     "wiki": 4,
-    "online": 2048
+    "online": 2053
   },
   "fastClassCounts": {
-    "pending:pending": 525,
+    "pending:pending": 520,
     "wiki:pending": 4,
-    "online:pending": 2048
+    "online:pending": 2053
   },
   "strategicCounts": {
-    "pending:0": 523,
+    "pending:0": 518,
     "wiki:0": 3,
-    "online:2": 49,
-    "online:1": 1999,
+    "online:2": 48,
+    "online:1": 2005,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2042
+      "count": 2047
     },
     {
       "id": "itch-new-feed",
-      "count": 2041
+      "count": 2046
     },
     {
       "id": "itch-newest-web",
-      "count": 2037
+      "count": 2042
     },
     {
       "id": "trends-rising-7d",
-      "count": 471
+      "count": 466
     },
     {
       "id": "trends-rising-30d",
-      "count": 288
+      "count": 285
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 218
+      "count": 216
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 179
+      "count": 177
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 113
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
       "count": 112
     },
     {
+      "id": "trends-rising-30d-horror-game",
+      "count": 110
+    },
+    {
       "id": "trends-rising-7d-itch-io",
-      "count": 93
+      "count": 92
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -67,11 +67,11 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 51
+      "count": 50
     },
     {
       "id": "itch-popular",
-      "count": 51
+      "count": 50
     },
     {
       "id": "itch-featured-feed",
@@ -939,25 +939,6 @@
       ]
     },
     {
-      "name": "You Leave Grass In Your Wake",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Pop Blackhead — 3D Nose Blackhead Removal",
       "channel": "online",
       "fastClass": "pending",
@@ -1040,6 +1021,24 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Deblock",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
