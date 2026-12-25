@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-25T05:59:36.177Z",
+  "generatedAt": "2026-12-25T13:47:02.798Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2578,
+  "pendingSeo": 2577,
   "channelCounts": {
-    "pending": 525,
-    "online": 2049,
-    "wiki": 4
+    "pending": 523,
+    "wiki": 4,
+    "online": 2050
   },
   "fastClassCounts": {
-    "pending:pending": 525,
-    "online:pending": 2049,
-    "wiki:pending": 4
+    "pending:pending": 523,
+    "wiki:pending": 4,
+    "online:pending": 2050
   },
   "strategicCounts": {
-    "pending:0": 523,
-    "online:1": 2001,
+    "pending:0": 522,
     "wiki:0": 3,
     "online:2": 48,
+    "online:1": 2002,
     "wiki:1": 1,
-    "pending:1": 2
+    "pending:1": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 2042
+      "count": 2044
     },
     {
       "id": "itch-new-feed",
-      "count": 2041
+      "count": 2043
     },
     {
       "id": "itch-newest-web",
-      "count": 2037
+      "count": 2039
     },
     {
       "id": "trends-rising-7d",
-      "count": 471
+      "count": 470
     },
     {
       "id": "trends-rising-30d",
-      "count": 288
+      "count": 286
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 218
+      "count": 220
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -55,15 +55,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 110
+      "count": 109
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 93
+      "count": 91
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 73
+      "count": 72
     },
     {
       "id": "itch-new-popular-web",
@@ -74,14 +74,6 @@
       "count": 50
     },
     {
-      "id": "itch-featured-feed",
-      "count": 8
-    },
-    {
-      "id": "itch-featured",
-      "count": 8
-    },
-    {
       "id": "steam-latest-indie",
       "count": 8
     },
@@ -90,12 +82,16 @@
       "count": 8
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 3
+      "id": "itch-featured-feed",
+      "count": 7
     },
     {
-      "id": "poki-new",
-      "count": 2
+      "id": "itch-featured",
+      "count": 7
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 3
     },
     {
       "id": "lagged-new",
@@ -103,6 +99,10 @@
     },
     {
       "id": "steam-popular-new",
+      "count": 1
+    },
+    {
+      "id": "poki-new",
       "count": 1
     }
   ],
@@ -1013,25 +1013,6 @@
       ]
     },
     {
-      "name": "the last elevator",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "poki-new"
-      ]
-    },
-    {
       "name": "Dance of Elements",
       "channel": "online",
       "fastClass": "pending",
@@ -1040,6 +1021,24 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Deblock",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
